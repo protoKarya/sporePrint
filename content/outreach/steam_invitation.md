@@ -26,6 +26,18 @@ relation = "extends"
 label = "The metric tensor framework — golden ratio on VR, underwater, and arbitrary display surfaces"
 
 [[extra.companions]]
+url = "/products/inkFish/"
+title = "inkFish"
+relation = "evidence_for"
+label = "The holder, the player, and the Steam hardware this letter is about"
+
+[[extra.companions]]
+url = "/products/octoPus/"
+title = "octoPus"
+relation = "evidence_for"
+label = "The arms that put that layer on a gate"
+
+[[extra.companions]]
 url = "/architecture/discovery-log/"
 title = "Discovery Log"
 relation = "evidence_for"
@@ -110,6 +122,18 @@ The full mathematical framework — metric tensors, π–φ–5 entanglement, go
 No tokens. No mining. No speculation. No artificial scarcity. NUCLEUS uses the same cryptographic primitives as SSH, WireGuard, and git — Ed25519, BLAKE3, ChaCha20-Poly1305, append-only logs.
 
 You banned crypto games because you saw speculation masquerading as innovation. This is engineering masquerading as nothing.
+
+---
+
+## What Already Reaches the Hardware
+
+The letter is not waiting on a prototype that does not exist.
+
+**[inkFish](@/products/inkFish.md)** is the Steam layer. A holder stays on the machine. A player arrives through Family Sharing. The Frame, the Deck, the Vive lineage, and the direct Wi-Fi link are already named in the crate, and the crate lives in [protoKarya](https://github.com/protoKarya/inkFish).
+
+**[octoPus](@/products/octoPus.md)** is the reach. It carries that layer off this body: onto the south pole by SSH, onto the Frame by USB-C, and toward the heart by git. The arms that have not closed are named too.
+
+HADR is the geometry of the picture those devices show. These two are how the picture gets there.
 
 ---
 
