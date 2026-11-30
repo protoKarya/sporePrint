@@ -3,6 +3,10 @@ title = "hypothesis · H₁ on sporePrint"
 description = "The claims live here. The HUD is the instrument that tests them. Academic, creative, immortal."
 +++
 
+## FAMILY · sporePrint
+
+Siblings: [sporePrint](@/_index.md) · [coGen](@/cogen/_index.md) · [hypothesis](@/hypothesis/_index.md). protoKarya.
+
 Hypothesis is academic. It lives on **sporePrint**.
 
 The HUD at hud.primals.eco/senses#hypothesis is the **instrument**. This hall is the **claim**.

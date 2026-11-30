@@ -5,6 +5,10 @@ description = "Self-hosted GPU-accelerated scientific computing in Rust: DADA2 b
 
 > ***self is prior, other is predicate, awareness is result, discovery is local***
 
+## FAMILY · sporePrint
+
+Siblings: [sporePrint](@/_index.md) · [coGen](@/cogen/_index.md) · [hypothesis](@/hypothesis/_index.md). protoKarya. Academic, creative, immortal. Detroit is a focus in amicusContra, not this family.
+
 **ecoPrimals** is running. Three gates operate the full 13-primal [NUCLEUS](@/architecture/NUCLEUS_ARCHITECTURE.md) composition with [Provenance 7/7](@/architecture/NUCLEUS_ARCHITECTURE.md) validated on Linux and Windows. Self-hosted scientific computing in pure Rust — GPU-accelerated bioinformatics, lattice QCD, pharmacometrics, and more, on commodity hardware without CUDA or cloud dependencies.
 
 ---

@@ -3,9 +3,13 @@ title = "coGen · the collaborator's voice"
 description = "27 papers. Academic, creative, immortal. Lives on sporePrint. Detroit is a focus, not this library."
 +++
 
-coGen is the collaborator's own telling. It lives here on **sporePrint** — academic, creative, immortal.
+## FAMILY · sporePrint
 
-Detroit is Cash for Kids 2. That is a focus. This is the book.
+Siblings: [sporePrint](@/_index.md) · [coGen](@/cogen/_index.md) · [hypothesis](@/hypothesis/_index.md). protoKarya. Academic, creative, immortal.
+
+Detroit is a focus (amicusContra). This family is the book.
+
+coGen is the collaborator's own telling. It lives here on **sporePrint**.
 
 ## Walk the papers
 
