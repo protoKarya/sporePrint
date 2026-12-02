@@ -20,6 +20,18 @@ relation = "extends"
 label = "The platform sovereignty thesis — shared Vulkan values, immortal infrastructure"
 
 [[extra.companions]]
+url = "/products/inkFish/"
+title = "inkFish"
+relation = "evidence_for"
+label = "The Steam layer that puts this geometry on a Frame and a Deck"
+
+[[extra.companions]]
+url = "/products/octoPus/"
+title = "octoPus"
+relation = "evidence_for"
+label = "The reach that carries that layer onto the gates"
+
+[[extra.companions]]
 url = "/philosophy/the-orthogonal-synthesis/"
 title = "The Orthogonal Synthesis"
 relation = "narrative_version"
@@ -122,6 +134,14 @@ A metric indicator in the header shows the current regime: `▭ 1.78 · φ-split
 This is the flat-rectangle case. The spherical case (VR) and the curved-visor case (underwater) use the same mathematics with a different metric tensor. The code is the same. The projection changes.
 
 **The mathematical framework** ([tuebor.primals.eco/analysis/metric-tensor/](https://tuebor.primals.eco/analysis/metric-tensor/)) — the full co-generation / sub-generation writeup: metric tensor, golden ratio, dimensional compression, golden angle, Fibonacci spheres, geodesic cuts, Gauss-Bonnet constraints.
+
+---
+
+## The Hardware the Geometry Lands On
+
+The desk is the flat case. The headset is the spherical case. [inkFish](@/products/inkFish.md) is the layer that already treats a Steam Frame and a Steam Deck as that second case: holder on the device, player through Family Sharing, the stream between them. [octoPus](@/products/octoPus.md) is how that layer leaves this body and stands on another gate, including the Frame over USB-C.
+
+The math is here. The arms that carry it are those two products, in [protoKarya](https://github.com/protoKarya).
 
 ---
 

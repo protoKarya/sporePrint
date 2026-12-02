@@ -45,6 +45,8 @@ or dependent on unreleased compositions.
 | **{{ entity(name="lithospore") }}** | [Self-verifying scientific deployment](@/products/lithoSpore.md) | LTEE reproduction: 75/75 checks, 7 modules. USB-deployable |
 | **{{ entity(name="projectfoundation") }}** | Institutional adoption bridge | Pattern library complete, awaiting external pilot |
 | **[tideGlass](@/products/tideglass.md)** | Sovereign GPS platform | Phase 0 — GPS paper reproduction underway |
+| **[inkFish](@/products/inkFish.md)** | Sovereign Steam — Frame, Deck, holder and player | protoKarya. The crate is `inkfish` 0.1.0 |
+| **[octoPus](@/products/octoPus.md)** | The reach that carries inkFish onto the gates | protoKarya. Arms closed on this body, south, and the Frame |
 
 ---
 

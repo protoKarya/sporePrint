@@ -22,3 +22,5 @@ foundation = true
 The Valve/Steam invitation is more detailed: [An Invitation to Valve](@/outreach/steam_invitation.md).
 
 The mathematical framework for display surfaces and layout: [Human-Augmented Digital Reality](@/outreach/hadr_invitation.md).
+
+The layer that already sits on Steam hardware: [inkFish](@/products/inkFish.md). The arms that carry it to a gate: [octoPus](@/products/octoPus.md).
