@@ -7,7 +7,7 @@
       "alternateName": ["ecoPrimal", "primals.eco"],
       "url": "https://primals.eco",
       "description": "Sovereign scientific computing in pure Rust. 16 composable programs (primals), 9 validation domains (springs), vendor-agnostic GPU compute via WebGPU/WGSL. 175+ peer-reviewed papers reproduced. No CUDA, no cloud, no vendor lock-in. AGPL-3.0-or-later.",
-      "email": "eco.primal@pm.me",
+      "email": "gaia@primals.eco",
       "sameAs": [
         "https://orcid.org/0009-0004-2141-0321",
         "https://keyoxide.org/aspe:keyoxide.org:LE2B7C7QUIRLE5OP3TUA5ADXL4",

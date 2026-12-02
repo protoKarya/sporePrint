@@ -233,9 +233,9 @@ def fill_voxel_cells(voxel: dict) -> dict:
                 "contributors": [
                     "Klein bottle topology (WAN=LAN, non-orientable)",
                     "7-node LAN mesh (10G backbone)",
-                    "WireGuard membrane (golgi ↔ eastGate ↔ northGate)",
+                    "LAN membrane (eastGate ↔ northGate ↔ graftGate)",
                 ],
-                "evidence": "HARDWARE_INVENTORY.md, 14 hosts alive on 192.168.4.0/24",
+                "evidence": "HARDWARE_INVENTORY.md, cardinal gates alive on LAN",
             },
             "immunity": {
                 "filled": True,

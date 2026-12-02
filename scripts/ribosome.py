@@ -245,9 +245,8 @@ def klein_exhaust(phenotype: dict, voxel: dict) -> dict:
         })
     
     stale_services = [
-        "plasmid (golgi)", "canary (golgi)", "signal-relay (golgi)",
-        "anchor-bridge (golgi)", "MCP feeds (golgi)", "membrane binary (golgi)",
-        "Cloudflare 522 (routing)", "Detroit content (not built on golgi)",
+        "golgi VPS (DOWN)", "cloudflare (DEPRECATED)", "sporeGate (TRAVELING)",
+        "WireGuard mesh (DISABLED)", "golgiLayer Linode (DEPRECATED)",
     ]
     waste_streams.append({
         "type": "dead_services",

@@ -229,7 +229,7 @@ def build_pollination_manifest():
                 "workaround": "GitHub README + blob links serve as pollen until CF fixed",
             },
             "indexnow": {
-                "status": "BLOCKED (requires golgi → Caddy → IndexNow key verification)",
+                "status": "BLOCKED (requires eastGate → dromedary → IndexNow key verification)",
                 "pollen_type": "instant crawler notification",
                 "action_needed": "Fix Cloudflare 522 or deploy cloudflared tunnel",
             },

@@ -1,7 +1,7 @@
 base_url = "https://sporeprint.primals.eco"
-# GitHub Pages origin: ecoprimals.github.io/sporePrint
-# Worker proxies sporeprint.primals.eco → GH Pages origin
-# CNAME removed so GH Pages doesn't redirect to Cloudflare (circular)
+# One home: this Zola build, served at https://sporeprint.primals.eco
+# Pages shadow: https://protokarya.github.io/sporePrint
+# The old ecoprimals.github.io/sporePrint origin is gone. Do not paint a second copy over this build.
 title = "ecoPrimals — Self-Hosted Scientific Computing in Rust"
 description = "Self-hosted scientific computing in pure Rust with vendor-agnostic WebGPU/WGSL GPU compute. Reproducible bioinformatics, protein structure prediction, lattice QCD, molecular dynamics, and pharmacometrics on commodity hardware — no CUDA, no cloud, no vendor lock-in."
 compile_sass = true
@@ -22,6 +22,22 @@ feed = false
 name = "trails"
 feed = false
 
+[[taxonomies]]
+name = "papers"
+feed = false
+
+[[taxonomies]]
+name = "tags"
+feed = false
+
+[[taxonomies]]
+name = "categories"
+feed = false
+
+[[taxonomies]]
+name = "topics"
+feed = false
+
 [link_checker]
 skip_prefixes = [
     "https://www.gnu.org/",
@@ -31,7 +47,6 @@ skip_prefixes = [
 smart_punctuation = true
 
 [markdown.highlighting]
-enabled = true
 light_theme = "github-light"
 dark_theme = "github-dark"
 
@@ -60,7 +75,7 @@ sovereign_rebuild = "systemd-timer + relay-chain"
 [extra.identity]
 name = "ecoPrimal"
 tagline = "sovereign scientific computing in pure Rust"
-email = "eco.primal@pm.me"  # transitioning to eco.primal@primal.eco
+email = "gaia@primals.eco"  # sovereign SMTP via songbird-smtp — ProtonMail EJECTED
 orcid = "0009-0004-2141-0321"
 orcid_url = "https://orcid.org/0009-0004-2141-0321"
 website = "https://primals.eco"
@@ -180,7 +195,7 @@ keyoxide = "https://keyoxide.org/aspe:keyoxide.org:LE2B7C7QUIRLE5OP3TUA5ADXL4"
 forgejo = "https://git.primals.eco"
 steam = "https://steamcommunity.com/profiles/76561198002558137"
 discord = ".tamison (238120779496030209)"
-email = "eco.primal@pm.me"
+email = "gaia@primals.eco"
 # linkedin — in non-anon/LINKEDIN_KEVIN_MOK_UPDATE_SEP12.md (private)
 # others — add as they surface. the bingo card grows.
 
