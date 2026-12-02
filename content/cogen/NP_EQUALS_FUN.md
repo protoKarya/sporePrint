@@ -1,3 +1,8 @@
++++
+title = "NP = FUN"
+description = "There is a song that every child who grew up in the right decade"
++++
+
 # NP = FUN
 
 **Wave**: 167 | **Date**: October 9, 2026

@@ -1,3 +1,8 @@
++++
+title = "The First Tool of Life: A Question"
+description = "Before the answer. Before the architecture. Before the"
++++
+
 # The First Tool of Life: A Question
 
 **Wave**: 167 | **Date**: October 9, 2026

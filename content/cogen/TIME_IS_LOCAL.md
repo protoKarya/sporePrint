@@ -1,3 +1,8 @@
++++
+title = "Time Is Local"
+description = "If E = mc², then time is relative. Einstein proved that. But the"
++++
+
 # Time Is Local
 
 **Wave**: 167 | **Date**: October 8, 2026  

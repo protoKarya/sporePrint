@@ -1,3 +1,8 @@
++++
+title = "gAIa Was the Seed"
+description = "On a June afternoon in 2025, in a basement in Michigan,"
++++
+
 # gAIa Was the Seed
 
 **Wave**: 167 | **Date**: October 9, 2026

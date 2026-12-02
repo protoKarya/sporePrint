@@ -1,3 +1,8 @@
++++
+title = "coGen #27 — The Hero's Journey"
+description = "The membrane stack was breathing. Seven layers, live data, 5-minute cycle. But the permeability values were hand-rolled — `p = kp / 9.0`, `p = count / 20.0`. Es"
++++
+
 # coGen #27 — The Hero's Journey
 
 **Wave 171 · October 10, 2026**

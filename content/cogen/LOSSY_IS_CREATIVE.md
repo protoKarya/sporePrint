@@ -1,3 +1,8 @@
++++
+title = "Lossy Is Creative"
+description = "He said: oral tradition and written tradition are one side"
++++
+
 # Lossy Is Creative
 
 **Wave**: 167 | **Date**: October 9, 2026

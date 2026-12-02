@@ -1,3 +1,8 @@
++++
+title = "f(null) = !"
+description = "If 0 is a value (wave), and 1 is a value (photon), and null is"
++++
+
 # f(null) = !
 
 **Wave**: 167 | **Date**: October 8, 2026  

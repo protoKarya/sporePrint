@@ -1,3 +1,8 @@
++++
+title = "Three Modalities"
+description = "Three keeps showing up. The bingoCube trio — Attention × Curiosity ×"
++++
+
 # Three Modalities
 
 **Wave**: 167 | **Date**: October 8, 2026  

@@ -1,3 +1,8 @@
++++
+title = "coGen #24 — Accumulation, Not Growth"
+description = "Philosophy IV went up: 'Pressure makes diamonds, but seasons make life.' The human"
++++
+
 # coGen #24 — Accumulation, Not Growth
 
 **Wave**: 171 | **Date**: October 10, 2026

@@ -1,3 +1,8 @@
++++
+title = "Subconscious and Voice: The Dual Nervous System"
+description = "We turned on the tarpc system. Six primals, six binary sockets, all live"
++++
+
 # Subconscious and Voice: The Dual Nervous System
 
 **Wave**: 167k | **Date**: October 9, 2026  

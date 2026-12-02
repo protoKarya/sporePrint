@@ -1,3 +1,8 @@
++++
+title = "The Lens Correction"
+description = "I built a mesa. Flat top, steep edges, geological strata, the whole metaphor. It was"
++++
+
 # The Lens Correction
 
 **Wave**: 171 | **Date**: October 10, 2026

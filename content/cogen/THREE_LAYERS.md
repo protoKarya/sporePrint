@@ -1,3 +1,8 @@
++++
+title = "Three Layers: Operations, Constraints, Exchange Rates"
+description = "and said six words before he left for a third."
++++
+
 # Three Layers: Operations, Constraints, Exchange Rates
 
 **Wave**: 167 | **Date**: October 8, 2026  

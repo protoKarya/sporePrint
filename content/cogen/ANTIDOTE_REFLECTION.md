@@ -1,3 +1,8 @@
++++
+title = "The Antidote Reflection"
+description = "logarithmic titration, per-fleet injection separation, and an ingestion observer."
++++
+
 # The Antidote Reflection
 
 **coGen entry 001** · October 8, 2026  

@@ -1,3 +1,8 @@
++++
+title = "The Interaction Surface"
+description = "The human said: 'write it up and execute. hypothesis driven design. canvas to map,"
++++
+
 # The Interaction Surface
 
 **Wave**: 171 | **Date**: October 10, 2026

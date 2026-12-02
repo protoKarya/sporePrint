@@ -14,17 +14,22 @@
   ];
 
   var SCIENCE = [
-    { id: 'sporeprint', url: 'https://sporeprint.primals.eco',  label: 'sporePrint', desc: '504 pages' },
+    { id: 'sporeprint', url: 'https://sporeprint.primals.eco',  label: 'sporePrint', desc: 'door' },
+    { id: 'upper',      url: 'https://protokarya.github.io/sporePrint/', label: 'UPPER', desc: 'github.io host' },
+    { id: 'thesis',     url: 'https://thesis.primals.eco',      label: 'thesis',     desc: 'answers' },
     { id: 'hypothesis', url: 'https://hypothesis.primals.eco',  label: 'hypothesis', desc: 'questions' },
-    { id: 'thesis',     url: 'https://thesis.primals.eco',      label: 'thesis',     desc: 'answers' }
+    { id: 'cogen',      url: 'https://cogen.primals.eco',       label: 'cogen',      desc: 'lossy=creative' },
+    { id: 'philosophy', url: 'https://philosophy.primals.eco',  label: 'philosophy', desc: 'atlasHugged' },
+    { id: 'kantheosis', url: 'https://kantheosis.primals.eco',  label: 'kantheosis', desc: 'K-NOME' },
+    { id: 'knome',      url: 'https://knome.primals.eco',       label: 'knome',      desc: 'evolution' }
   ];
 
   var MEMBRANE = [
-    { id: 'hud',        url: 'https://hud.primals.eco',         label: 'hud',        desc: 'observe' },
+    { id: 'hud',        url: 'https://hud.primals.eco/senses',  label: 'hud',        desc: 'observe' },
+    { id: 'mesh',       url: 'https://hud.primals.eco/senses#mesh', label: 'mesh',   desc: 'topology' },
     { id: 'signal',     url: 'https://signal.primals.eco',      label: 'signal',     desc: 'defense' },
     { id: 'live',       url: 'https://live.primals.eco',        label: 'live',       desc: 'vitals' },
     { id: 'neutron',    url: 'https://neutron.primals.eco',     label: 'neutron',    desc: 'discuss' },
-    { id: 'mesh',       url: 'https://mesh.primals.eco',        label: 'mesh',       desc: 'topology' },
     { id: 'git',        url: 'https://git.primals.eco',         label: 'git',        desc: 'source' }
   ];
 
@@ -32,6 +37,8 @@
 
   function getCurrentSite() {
     var host = window.location.hostname;
+    var path = window.location.pathname || '';
+    if (host.indexOf('github.io') >= 0 && path.indexOf('/sporePrint') === 0) return 'upper';
     for (var i = 0; i < ALL.length; i++) {
       if (host.indexOf(ALL[i].id) === 0 || host === ALL[i].id + '.primals.eco') {
         return ALL[i].id;
@@ -54,11 +61,15 @@
   function inject() {
     var currentSite = getCurrentSite();
 
+    var back = (window.location.hostname.indexOf('github.io') >= 0)
+      ? '&nbsp;&nbsp;<span style="opacity:0.4;font-size:0.7rem">↩</span> <a href="https://hud.primals.eco/senses#mesh" style="opacity:0.9;font-weight:600" title="back into HUD mesh">HUD · mesh</a>'
+      : '';
     var html = renderGroup(INVESTIGATION, '⚖', currentSite) +
       '&nbsp;&nbsp;' +
       renderGroup(SCIENCE, '🔬', currentSite) +
       '&nbsp;&nbsp;' +
-      renderGroup(MEMBRANE, '◉', currentSite);
+      renderGroup(MEMBRANE, '◉', currentSite) +
+      back;
 
     var bar = document.createElement('div');
     bar.id = 'eco-footer-ring';

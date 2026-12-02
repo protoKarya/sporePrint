@@ -1,3 +1,8 @@
++++
+title = "The Key IS the Equals"
+description = "He said: 'cascade from git, we are having trouble with the rustdesk, it looks like"
++++
+
 # The Key IS the Equals
 
 **Wave**: 171 | **Date**: October 10, 2026

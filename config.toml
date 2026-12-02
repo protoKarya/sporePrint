@@ -1378,6 +1378,10 @@ ridge_pages = ["/getting-started/"]
 [extra.sidebar]
 sections = [
   "pseudospore",
+  "hypothesis",
+  "cogen",
+  "thesis",
+  "philosophy",
   "data",
   "lab",
   "science",

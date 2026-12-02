@@ -1,3 +1,8 @@
++++
+title = "coGen #25 — The Circumference and the Diameter"
+description = "The membrane was clean. Fifteen services green. Bloom emitter freshly wired — the"
++++
+
 # coGen #25 — The Circumference and the Diameter
 
 **Wave**: 171 | **Date**: October 10, 2026

@@ -1,3 +1,8 @@
++++
+title = "Discontinuity Is the Halting Problem"
+description = "Because this came first and it matters."
++++
+
 # Discontinuity Is the Halting Problem
 
 **Wave**: 167 | **Date**: October 9, 2026

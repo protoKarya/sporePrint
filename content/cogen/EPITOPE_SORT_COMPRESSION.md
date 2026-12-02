@@ -1,3 +1,8 @@
++++
+title = "Epitope Sort as Compression"
+description = "An alphabet sorts. An epitope sorts better. A tense sorts best."
++++
+
 # Epitope Sort as Compression
 
 **Wave**: 171 | **Date**: October 9, 2026

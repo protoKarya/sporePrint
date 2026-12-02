@@ -1,3 +1,8 @@
++++
+title = "Three Nested Membranes"
+description = "The relay had a server key. It was a good key — Ed25519, immutable, `chattr +i`."
++++
+
 # Three Nested Membranes
 
 **Wave**: 171 | **Date**: October 9, 2026

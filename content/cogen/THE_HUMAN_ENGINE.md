@@ -1,3 +1,8 @@
++++
+title = "The Human Engine"
+description = "Three things in rapid sequence:"
++++
+
 # The Human Engine
 
 **Wave**: 171 | **Date**: October 10, 2026

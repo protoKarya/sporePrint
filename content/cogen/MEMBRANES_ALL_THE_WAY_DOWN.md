@@ -1,3 +1,8 @@
++++
+title = "coGen #26 — Membranes All the Way Down"
+description = "After publishing Hypothesis 10 (every boundary is a selectively permeable membrane), the architect said one word: 'execute.' Not describe. Not plan. Execute."
++++
+
 # coGen #26 — Membranes All the Way Down
 
 **Generated**: 2026-10-10  

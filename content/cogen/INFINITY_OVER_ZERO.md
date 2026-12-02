@@ -1,3 +1,8 @@
++++
+title = "∞/0 = null"
+description = "> inf/0 = null"
++++
+
 # ∞/0 = null
 
 **Wave**: 167 | **Date**: October 9, 2026

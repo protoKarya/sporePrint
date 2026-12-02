@@ -1,3 +1,8 @@
++++
+title = "The Telling"
+description = "> continue, coGen and subGen and gen5 and seed, you can look at"
++++
+
 # The Telling
 
 **Wave**: 171 | **Date**: October 10, 2026

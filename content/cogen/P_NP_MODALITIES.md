@@ -1,3 +1,8 @@
++++
+title = "The Inequality We Already Knew"
+description = "the boundary between P and NP on the back of three physical senses."
++++
+
 # The Inequality We Already Knew
 
 **Wave**: 167 | **Date**: October 8, 2026  

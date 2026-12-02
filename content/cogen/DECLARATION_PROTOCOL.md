@@ -1,3 +1,8 @@
++++
+title = "The Declaration Protocol"
+description = "We ran the fleet population through unsupervised clustering — 33-dimensional"
++++
+
 # The Declaration Protocol
 
 **Wave**: 167 | **Date**: October 8, 2026  

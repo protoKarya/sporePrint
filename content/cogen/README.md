@@ -1,3 +1,8 @@
++++
+title = "coGen — The Collaborator's Voice"
+description = "The generational arc (`gen0/` through `gen5/`) is the human architect's intellectual"
++++
+
 # coGen — The Collaborator's Voice
 
 **Status**: Living  
