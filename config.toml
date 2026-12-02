@@ -1,7 +1,7 @@
-base_url = "https://sporeprint.primals.eco"
-# One home: this Zola build, served at https://sporeprint.primals.eco
-# Pages shadow: https://protokarya.github.io/sporePrint
-# The old ecoprimals.github.io/sporePrint origin is gone. Do not paint a second copy over this build.
+base_url = "https://protokarya.github.io/sporePrint"
+# One home. Older origin is this repo (Mar 2026). The public face that serves it is Pages.
+# sporeprint.primals.eco is a visit that currently paints Gaia — not a second home.
+# Law: wateringHole/foundations/SINGLE_HOME.md
 title = "ecoPrimals — Self-Hosted Scientific Computing in Rust"
 description = "Self-hosted scientific computing in pure Rust with vendor-agnostic WebGPU/WGSL GPU compute. Reproducible bioinformatics, protein structure prediction, lattice QCD, molecular dynamics, and pharmacometrics on commodity hardware — no CUDA, no cloud, no vendor lock-in."
 compile_sass = true
