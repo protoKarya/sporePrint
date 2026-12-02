@@ -174,7 +174,10 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
         <li><a href="{{ get_url(path='@/backstory/_index.md') }}" {% if current_path is starting_with("/backstory") or current_path is starting_with("/thesis") or current_path is starting_with("/philosophy") or current_path is starting_with("/story") %}class="active" aria-current="true"{% endif %}>Backstory</a></li>
         <li><a href="{{ get_url(path='@/contact.md') }}" {% if current_path is starting_with("/contact") %}class="active" aria-current="true"{% endif %}>Contact</a></li>
         <li><a href="https://github.com/ecoPrimals" rel="noopener">GitHub</a></li>
-        <li><a href="https://signal.primals.eco/epitope-sort/" title="The campfire — shared observation">🔥 Campfire</a></li>
+        <li class="nav-divider"></li>
+        <li><a href="https://kevin.primals.eco" title="ME face">ME</a></li>
+        <li><a href="https://hud.primals.eco" title="Earth face">Earth</a></li>
+        <li><a href="https://ecoprimals.github.io/nestgate.io/" title="Tube face">Tube</a></li>
       </ul>
       {% if config.build_search_index %}
       <div class="nav-search" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="search-results">
