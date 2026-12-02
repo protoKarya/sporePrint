@@ -58,7 +58,7 @@ jobs:
         run: |
           FAILURES=0
           for path in "/" "/science/" "/science/01-anderson-qs/" "/science/119-the-gaia-institute/" "/architecture/"; do
-            STATUS=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "https://primals.eco${path}")
+            STATUS=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "https://protokarya.github.io/sporePrint${path}")
             if [[ "$STATUS" == "200" ]]; then
               echo "OK   $path ($STATUS)"
             else
