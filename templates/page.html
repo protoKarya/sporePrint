@@ -144,15 +144,20 @@
       var words = form.words.value.trim();
       if (words.length < 2) return false;
       var page = form.page ? form.page.value : location.pathname;
-      fetch('/mirror-message', {
+      var ear = (location.hostname.indexOf('github.io') >= 0)
+        ? 'https://hud.primals.eco/mirror-message'
+        : '/mirror-message';
+      fetch(ear, {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({words: words + ' [' + page + ']'})
+        body: JSON.stringify({words: words + ' [' + page + ']'}),
+        mode: 'cors',
+        credentials: 'omit'
       }).then(function(r) { return r.json(); }).then(function(d) {
         var resp = form.closest('.campfire-mirror').querySelector('.mirror-response');
-        resp.textContent = d.heard ? 'Heard. The membrane remembers.' : 'The mirror is full.';
+        resp.textContent = d.heard ? 'Heard. The membrane remembers.' : (d.why === 'full' ? 'The mirror is full.' : 'The fire flickered. Try again.');
         resp.style.display = 'block';
-        form.style.display = 'none';
+        if (d.heard) form.style.display = 'none';
       }).catch(function() {
         var resp = form.closest('.campfire-mirror').querySelector('.mirror-response');
         resp.textContent = 'The fire flickered. Try again.';
