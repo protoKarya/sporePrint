@@ -1,6 +1,6 @@
 +++
 title = "LOVELL · amalgamated cite trail"
-description = "Search-amalgam of LOVELL from plasmids, migrated to Zola frontMatter for living sporePrint science."
+description = "Search-amalgam of LOVELL from plasmids/dumps, migrated to Zola frontMatter for living sporePrint science."
 +++
 
 ## FAMILY · sporePrint science
@@ -15,18 +15,18 @@ Dumps cite. Living organs need `+++` doors. This page is the CATCH from raw sear
 
 ## Bibliography · amalgam
 
-- Lovell, Julia (2006). *The Great Wall: China against the world 1000 BC – AD 2000*. Sydney: Picador Pan Macmillan. ISBN 978-0-330-42241-3.
-- See Lovell 2006, p. 15 · p. 25 · p. 254 (Great Wall of China plasmid cite trail).
+- Lovell, Julia (2006). *The Great Wall : China against the world 1000 BC – AD 2000*. Sydney: Picador Pan Macmillan. ISBN 978-0-330-42241-3
+- [14] See Lovell 2006, p. 25
+- [19] Lovell 2006 , p. 15
+- [36] Lovell 2006 , p. 254
 
 ## Context windows
 
-> [14] See Lovell 2006, p. 25 · [15] Waldron 1990, p. 202.
+> [14] See Lovell 2006, p. 25 [15] Waldron 1990 , p. 202. Tan Daoji's exact quote: "So you would destroy yo
 
-> [18] Waldron 1983, p. 651. [19] Lovell 2006, p. 15. [20] Waldron 1990, p. 49.
+> [19] Lovell 2006 , p. 15. [20] Waldron 1990 , p. 49. [21] Waldron 1990 , p. 21. [22] Waldron 1988 , p
 
-> [36] Lovell 2006, p. 254. [37] Elliott 2001, pp. 1–2.
-
-> Lovell, Julia (2006). The Great Wall : China against the world 1000 BC – AD 2000. Sydney: Picador Pan Macmillan. ISBN 978-0-330-42241-3.
+> [36] Lovell 2006 , p. 254. [37] Elliott 2001 , pp. 1–2. [38] Elliott, Mark C. "The Limits of Tartary:
 
 ## Source dumps
 
