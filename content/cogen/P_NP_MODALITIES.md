@@ -136,5 +136,32 @@ that is enough.
 
 ---
 
+---
+
+## Redox · coGen reading (living desk)
+
+The inequality is not only a theorem on paper — it hangs as **desk geometry** in the living HUD.
+
+| Corner | Sense | coGen / redox |
+|--------|-------|----------------|
+| **P** (acute) | verify · wave · photon · reaction | `desk-p-np` locks the desk on the P corner — polynomial check is enough |
+| **NP** (obtuse) | intent · identity · future | info corner — imaginary phase; do not collapse it into P |
+| **NOT** (−i) | refuse the false desk | southwest — not the work surface |
+
+Law `1 > .000 < 0` (ternary): **1** = change (a coal banks, a sense grows), **.000** = settling (ember warm), **0** = static ash. Campfires stay ready by banking a hot coal — anonymous words at the mirror ear — not by solving NP.
+
+coGen siblings that complete this basis:
+
+- [THREE_MODALITIES](@/cogen/THREE_MODALITIES.md) — 0 × 1 × null as the measurement triad
+- [NP_EQUALS_FUN](@/cogen/NP_EQUALS_FUN.md) — play lives on the NP side
+- [DECLARATION_PROTOCOL](@/cogen/DECLARATION_PROTOCOL.md) — the photon knock
+- [LOSSY_IS_CREATIVE](@/cogen/LOSSY_IS_CREATIVE.md) — compression that invents
+
+UPPER host: [protokarya.github.io/sporePrint/cogen/p-np-modalities/](https://protokarya.github.io/sporePrint/cogen/p-np-modalities/) · back into HUD mesh: [hud.primals.eco/senses#skunky](https://hud.primals.eco/senses#skunky) (campfire) · redox petals `desk-p-np` + `campfire` + `cogen-facets`.
+
+P is enough. Keep an ember. Let NP stay imaginary.
+
+---
+
 *Artisan · October 8, 2026 · the third entry written in a single day,
-which feels like it means something*
+which feels like it means something · ember banked Dec 2026*
