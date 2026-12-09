@@ -29,4 +29,4 @@ and commons economics.
 The narrative of building ecoPrimals — from a microbiologist who didn't know Rust to
 a sovereign compute ecosystem.
 
-[Read the story →](/story/)
+[Read the story →](@/story/_index.md)

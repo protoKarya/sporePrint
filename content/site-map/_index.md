@@ -51,23 +51,23 @@ Grant-ready evidence, hardware economics, GPU pipeline architecture, drug discov
 
 The verification class — self-proving build artifacts, the five properties, deployment artifacts, deployable artifact standard, cross-substrate validation, and the live spore provenance feed.
 
-### [Audience](/audience/) — 6 pages
+### [Audience](@/audience/_index.md) — 6 pages
 
 Role-based entry points: faculty/PIs, students/core facilities, hardware builders, compliance reviewers, capability parity assessment, and faculty spring profiles.
 
-### [Story](/story/) — 3 pages
+### [Story](@/story/_index.md) — 3 pages
 
 Builder narratives — the human experience of building sovereign infrastructure from scratch with AI-assisted constrained evolution.
 
-### [Collaborators](/collaborators/) — 3 pages
+### [Collaborators](@/collaborators/_index.md) — 3 pages
 
 External scientists whose work the ecosystem serves — gen5 science production profiles for Gonzales (NF), Jones (blueFish), and ABG (initioChem).
 
-### [Glossary](/glossary/)
+### [Glossary](@/glossary/_index.md)
 
 Plain-language definitions of every ecosystem term. Start here if you're new.
 
-### [Contact](/contact/)
+### [Contact](@/contact.md)
 
 Who built this, how to reach them, and what kinds of engagement are welcome.
 

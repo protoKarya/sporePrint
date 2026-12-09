@@ -329,7 +329,7 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
       </p>
       <p class="cert-line">
         Certified: {{ config.extra.totals.measured_date | default(value="—") }} |
-        <a href="/certification/manifest.json">Verify</a>
+        <a href="{{ get_url(path='certification/manifest.json') }}">Verify</a>
       </p>
     </div>
   </footer>

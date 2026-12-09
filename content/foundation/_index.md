@@ -15,7 +15,7 @@ serve as historical context rather than active documentation.
 - [Lab](@/lab/_index.md) — science evidence and experiments
 - [Architecture](@/architecture/_index.md) — live operational documentation
 - [Products](@/products/_index.md) — deployed compositions
-- [Get Started](/getting-started/) — deploy on your hardware
+- [Get Started](@/getting-started/_index.md) — deploy on your hardware
 
 ---
 
@@ -35,10 +35,10 @@ Browse foundation pages within:
 These sections are complete bodies of work, accessible at their original URLs:
 
 - [Outreach](@/outreach/_index.md) — partnership invitations and community briefs (17 pages)
-- [Audience](/audience/) — guides for PIs, students, and builders (8 pages)
-- [Collaborators](/collaborators/) — collaboration models (4 pages)
-- [Glossary](/glossary/) — ecosystem terminology
+- [Audience](@/audience/_index.md) — guides for PIs, students, and builders (8 pages)
+- [Collaborators](@/collaborators/_index.md) — collaboration models (4 pages)
+- [Glossary](@/glossary/_index.md) — ecosystem terminology
 - [guideStone](@/guidestone/_index.md) — self-certifying publication infrastructure (7 pages)
-- [Vision](/vision/) — long-term ecosystem vision (3 pages)
+- [Vision](@/vision/_index.md) — long-term ecosystem vision (3 pages)
 
 See also: [Backstory](@/backstory/_index.md) for the thesis, philosophy, and narrative.

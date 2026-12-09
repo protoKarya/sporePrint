@@ -20,7 +20,7 @@ As of 27 November 2026 the JupyterHub cannot be reached. The relay path describe
 
 ## How it ran
 
-**JupyterHub 5.4.5** ran on [songBird](/primals/#songbird)-routed sovereign hardware at `lab.primals.eco`. No cloud. No exposed ports. Students, researchers, and collaborators connected through the WireGuard sovereign mesh — songBird's drawbridge routed HTTP traffic from golgi (VPS) to ironGate (compute node) via capability-based dispatch.
+**JupyterHub 5.4.5** ran on [songBird](@/lab/springs/_index.md)-routed sovereign hardware at `lab.primals.eco`. No cloud. No exposed ports. Students, researchers, and collaborators connected through the WireGuard sovereign mesh — songBird's drawbridge routed HTTP traffic from golgi (VPS) to ironGate (compute node) via capability-based dispatch.
 
 The compute substrate ran on a 64-core AMD EPYC 9124 with an RTX 5070 Ti GPU, 128GB ECC RAM, and NVMe storage. All primals communicate via BTSP Phase 3 AEAD (ChaCha20-Poly1305) and bind to `127.0.0.1` by default. Every notebook runs against real primals, not mocks — the same infrastructure that produced the baseCamp results.
 
