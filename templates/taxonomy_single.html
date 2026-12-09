@@ -65,6 +65,13 @@
     {% if entry.tier is defined %}
     <p class="entity-tier">Tier: <strong>{{ entry.tier }}</strong></p>
     {% endif %}
+
+    {# Living mesh dogfood door — crown → HUD (eat our own work) #}
+    {% if key == "barracuda" %}
+    <p class="entity-live"><a class="badge badge-rust" href="https://hud.primals.eco/barracuda">Living mesh · Zenodo + dogfood ↗</a>
+    <a class="badge badge-sovereign" href="https://doi.org/10.5281/zenodo.23600720">DOI 10.5281/zenodo.23600720</a>
+    <a class="badge badge-foundation" href="https://hud.primals.eco/barracuda#tensors-as-shaders">tensors→shaders arc</a></p>
+    {% endif %}
   </section>
 
   {# ── Capabilities / Primitives ── #}
@@ -118,7 +125,7 @@
             {% if target_entity %}
             <li class="connection-item">
               <span class="connection-relation">{{ edge.relation | replace(from="_", to=" ") }}</span>
-              <a href="/{{ target_entity.kind }}s/{{ edge.target }}/" class="entity-ref entity-{{ target_entity.kind }}">
+              <a href="{{ get_url(path='/' ~ target_entity.kind ~ 's/' ~ edge.target ~ '/') }}" class="entity-ref entity-{{ target_entity.kind }}">
                 <span aria-hidden="true">{{ target_entity.emoji }}&nbsp;</span>{{ target_entity.display }}
               </a>
             </li>
@@ -135,7 +142,7 @@
                 {% if edge.target == key %}
                 <li class="connection-item">
                   <span class="connection-relation">{{ edge.relation | replace(from="_", to=" ") }}</span>
-                  <a href="/{{ v.kind }}s/{{ k }}/" class="entity-ref entity-{{ v.kind }}">
+                  <a href="{{ get_url(path='/' ~ v.kind ~ 's/' ~ k ~ '/') }}" class="entity-ref entity-{{ v.kind }}">
                     <span aria-hidden="true">{{ v.emoji }}&nbsp;</span>{{ v.display }}
                   </a>
                 </li>
@@ -156,7 +163,7 @@
     <ul class="entity-related-list">
       {% for k, v in config.extra.entity_registry %}
         {% if v.domain is defined and v.domain == entry.domain and k != key %}
-        <li><a href="/{{ v.kind }}s/{{ k }}/" class="entity-ref entity-{{ v.kind }}"><span aria-hidden="true">{{ v.emoji }}&nbsp;</span>{{ v.display }}</a></li>
+        <li><a href="{{ get_url(path='/' ~ v.kind ~ 's/' ~ k ~ '/') }}" class="entity-ref entity-{{ v.kind }}"><span aria-hidden="true">{{ v.emoji }}&nbsp;</span>{{ v.display }}</a></li>
         {% endif %}
       {% endfor %}
     </ul>
