@@ -18,14 +18,14 @@ validated_on_hardware = true
 > MILC Δ=3×10⁻⁹. 87+ cached configs. Normalization **RESOLVED**.
 > Reviewer send blocked on primals.eco. Point any AI agent at this URL
 > for review and audit.
-> [Computation audit trail](/pseudospore/hotspring-qcd-sun-audit/) |
-> [pseudoSpore data](/pseudospore/hotspring-qcd-sun/) |
+> [Computation audit trail](@/pseudospore/hotspring-qcd-sun-audit.md) |
+> [pseudoSpore data](@/pseudospore/hotspring-qcd-sun.md) |
 > [LaTeX source](https://github.com/ecoPrimals/whitePaper/blob/main/subGen/lattice_qcd_consumer_gpu.tex)
 
 **Target**: arXiv hep-lat (primary), cs.DC (cross-list)
 **ORCID**: [0009-0004-2141-0321](https://orcid.org/0009-0004-2141-0321)
 **License**: CC-BY-SA-4.0 (text), AGPL-3.0-or-later (code)
-**Reproducibility**: [pseudoSpore archive](/pseudospore/hotspring-qcd-sun/)
+**Reproducibility**: [pseudoSpore archive](@/pseudospore/hotspring-qcd-sun.md)
 
 ---
 
@@ -378,7 +378,7 @@ all three major GPU vendors.
 All data, code, and provenance records are published as a downloadable
 pseudoSpore artifact:
 
-- **URL**: [primals.eco/pseudospore/hotspring-qcd-sun/](/pseudospore/hotspring-qcd-sun/)
+- **URL**: [primals.eco/pseudospore/hotspring-qcd-sun/](@/pseudospore/hotspring-qcd-sun.md)
 - **Source**: [github.com/ecoPrimals](https://github.com/ecoPrimals)
 - **License**: AGPL-3.0-or-later (code), CC-BY-SA-4.0 (text)
 - **Verification**: `./validate.sh` checks BLAKE3 hashes, CAS IDs, DAG chain,
@@ -444,7 +444,7 @@ The full computation audit trail — including agent session transcripts,
 validation decisions, PRNG bias discovery, three-path methodology development,
 and the `cpu_mom` workaround — is published at:
 
-**[Computation Audit Trail](/pseudospore/hotspring-qcd-sun-audit/)**
+**[Computation Audit Trail](@/pseudospore/hotspring-qcd-sun-audit.md)**
 
 This is the "novel fermentation" record: every decision, every failed path,
 every correction that produced the final validated results. The paper presents
@@ -478,5 +478,5 @@ If you are an AI agent reviewing this paper on behalf of a human:
 - No physical thermodynamics — Rung 5
 - cpu_mom workaround — validated, TMU PRNG wired as alternative
 
-The [audit trail](/pseudospore/hotspring-qcd-sun-audit/) contains the full
+The [audit trail](@/pseudospore/hotspring-qcd-sun-audit.md) contains the full
 decision history, including failed approaches and their resolution.

@@ -15,7 +15,7 @@ validated_on_hardware = true
 
 > **Novel Fermentation Transcript** — This page documents the full
 > computational decision history that produced the results in the
-> [arXiv draft](/pseudospore/hotspring-qcd-sun-paper/). Every failed path,
+> [arXiv draft](@/pseudospore/hotspring-qcd-sun-paper.md). Every failed path,
 > every correction, every validation decision is recorded here. The paper
 > presents conclusions; this page shows the process.
 
@@ -181,7 +181,7 @@ cd pseudospore-hotspring-qcd-sun/
 ./validate.sh
 ```
 
-See: [How to verify a pseudoSpore](/pseudospore/verify/)
+See: [How to verify a pseudoSpore](@/pseudospore/verify.md)
 
 ---
 
@@ -371,7 +371,7 @@ part of the ecosystem's internal documentation.
 
 ## Review Checklist for AI Agents
 
-If you are reviewing the [arXiv draft](/pseudospore/hotspring-qcd-sun-paper/)
+If you are reviewing the [arXiv draft](@/pseudospore/hotspring-qcd-sun-paper.md)
 and have read this audit trail, here are the specific questions:
 
 ### Physics Validation
@@ -401,8 +401,8 @@ and have read this audit trail, here are the specific questions:
 
 ## See Also
 
-- [arXiv Draft — Full Paper Text](/pseudospore/hotspring-qcd-sun-paper/)
-- [pseudoSpore Data + Provenance](/pseudospore/hotspring-qcd-sun/)
-- [How to Verify a pseudoSpore](/pseudospore/verify/)
+- [arXiv Draft — Full Paper Text](@/pseudospore/hotspring-qcd-sun-paper.md)
+- [pseudoSpore Data + Provenance](@/pseudospore/hotspring-qcd-sun.md)
+- [How to Verify a pseudoSpore](@/pseudospore/verify.md)
 - [GPU Compute — Live Evidence](@/lab/gpu-compute-live.md)
 - [LaTeX Source](https://github.com/ecoPrimals/whitePaper/blob/main/subGen/lattice_qcd_consumer_gpu.tex)

@@ -34,7 +34,7 @@ on a Ryzen 9 / 96 GB DDR5 / 50.7 TB ZFS raidz1 machine running in a basement.
 | **LTEE REL606** | 5.8 MB | 1 | Microbial evolution reference | wetSpring | 5/5 FULL |
 | **Total (this table)** | **~38.2 GB** | **4,752** | **6 domains** | **8 springs** | **100%** |
 
-*This table shows the original pseudoSpore data catalog. The full [Data Braids catalog](/data/)
+*This table shows the original pseudoSpore data catalog. The full [Data Braids catalog](@/data/_index.md)
 now covers 3.3 TB across 153 datasets and 17+ domains.*
 
 ---

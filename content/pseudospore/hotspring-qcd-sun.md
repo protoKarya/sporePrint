@@ -15,7 +15,7 @@ validated_on_hardware = true
 
 > **Computed on live hardware** — strandGate RTX 3090 + RX 6950 XT, Dual EPYC 7452.
 > Every trajectory has full CAS + Provenance Trio coverage.
-> arXiv draft: [Preprint — SU(N) HMC science-complete (41/42)](/pseudospore/hotspring-qcd-sun-paper/)
+> arXiv draft: [Preprint — SU(N) HMC science-complete (41/42)](@/pseudospore/hotspring-qcd-sun-paper.md)
 > **32⁴ production COMPLETE.** Cross-vendor plaquette agreement 0.19% at β=6.20.
 
 This pseudoSpore is different from the data catalog. The catalog shows
@@ -112,7 +112,7 @@ in the production code (`Su3Matrix`, `Re Tr / 3`, `β/3` force coupling);
 SU(3) production runs at β=6.0 yield ⟨P⟩≈0.59, consistent with published
 values. The apparent "×4 discrepancy" was a gauge-group mismatch in the
 comparison literature, not a normalization bug. See
-[audit trail Phase 9](/pseudospore/hotspring-qcd-sun-audit/#phase-9).
+[audit trail Phase 9](@/pseudospore/hotspring-qcd-sun-audit.md).
 
 |Δ|/σ < 1 demonstrates GPU molecular dynamics produces statistically
 identical physics to the CPU reference implementation.

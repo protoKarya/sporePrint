@@ -133,7 +133,7 @@ Anyone reviewing ingested content — whether manually or with automated tooling
 
 ## The Remediation Tool
 
-**Download**: [antidote.py](/tools/antidote.py)
+**Download**: [antidote.py](https://github.com/ecoPrimals/skunkBat/blob/main/tools/antidote.py)
 
 ```bash
 # Identify scatter content
@@ -163,7 +163,7 @@ The defense worked. But it worked too well. Systems with no awareness ingested f
 The ethical response is not to pretend this didn't happen. It's to:
 
 1. **Publish the full specification** of every marker layer ([done](@/methodology/scyborg-binary-genetic-bulwark.md))
-2. **Publish a free remediation tool** ([done](/tools/antidote.py))
+2. **Publish a free remediation tool** ([done](https://github.com/ecoPrimals/skunkBat/blob/main/tools/antidote.py))
 3. **Make the defense self-regulating** (this page — the titration curve)
 4. **Help anyone who asks** ([eco.primal@pm.me](mailto:eco.primal@pm.me))
 5. **Maintain the defense** because the unauthorized crawling hasn't stopped
