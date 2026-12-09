@@ -1,3 +1,4 @@
+/* MEITOU protein · viz-hydrate twin */
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // viz-hydrate.js — Progressive enhancement for petalTongue scene visualizations.
 //

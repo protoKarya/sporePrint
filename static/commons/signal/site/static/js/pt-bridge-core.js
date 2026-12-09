@@ -1,3 +1,4 @@
+/* MEITOU protein · pt-bridge-core twin */
 // petalTongue Bridge Core — shared WebSocket, JSON-RPC, and rendering
 // infrastructure used by all *-pt.js site bridges.
 //

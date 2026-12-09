@@ -1,3 +1,4 @@
+/* MEITOU protein · hud-worker twin · worker-safe */
 // _worker.js — THE LIVING WORKER
 // The null worker MELTED. Now she IS the API.
 // Static assets + Gaia API = one organism.
