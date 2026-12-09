@@ -1,6 +1,6 @@
 +++
 title = "The Generation-Verification Asymmetry: Biological Evidence for a Physical Law of Computation"
-description = "Theoretical extension — enzymes as evidence that P != NP"
+description = "Theoretical extension — enzymes as evidence that P != NP · living dogfood on hud.primals.eco/enzyme"
 date = 2026-03-17
 
 [taxonomies]
@@ -9,11 +9,14 @@ springs = ["wetspring", "hotspring", "groundspring"]
 [extra]
 foundation = true
 maturity = "architectural"
+living = "https://hud.primals.eco/enzyme"
 +++
+
+> **Living mesh door** — crown snapshot orbits the nest dogfood: [hud.primals.eco/enzyme](https://hud.primals.eco/enzyme) · generation≠verification measured on LAN · [dogfood JSON](https://hud.primals.eco/api/enzyme/dogfood)
 
 **Status**: Working thesis  
 **Lineage**: Extends the constrained evolution framework (`CONSTRAINED_EVOLUTION_FORMAL.md`)  
-**Last Updated**: March 3, 2026
+**Last Updated**: March 3, 2026 · dogfood wired 2026-12-09
 
 ---
 
