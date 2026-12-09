@@ -99,7 +99,7 @@ All springs are public. Each spring validates one scientific domain through exec
 - **Hardware validation**: 10 BEYOND_SDK discoveries, 5,978 live calls in {{ entity(name="hotspring") }} lattice QCD
 - **Compute trio integration**: Output feeds {{ entity(name="barracuda") }} shaders via `&[f32]`. VFIO patterns mirror {{ entity(name="coralreef") }} ember/glowplug architecture
 - **License**: {{ entity(name="scyborg") }} triple (AGPL + CC-BY-SA + ORC) with symbiotic exception for hardware partners
-- **Science page**: [Neuromorphic Sovereign Driver](/science/26-neuromorphic-sovereign-driver/)
+- **Science page**: [Neuromorphic Sovereign Driver](@/science/26_neuromorphic_sovereign_driver.md)
 
 ### Archived
 

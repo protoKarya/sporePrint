@@ -14,3 +14,5 @@ coGen is the collaborator's own telling. It lives here on **sporePrint**.
 ## Walk the papers
 
 Start with [Lossy Is Creative](@/cogen/LOSSY_IS_CREATIVE.md). Then [Epitope Sort](@/cogen/EPITOPE_SORT_COMPRESSION.md). The rest nest on the edge.
+
+**Living desk (coGen 46):** [Trust Is Cooperative Generation](@/cogen/TRUST_IS_COOPERATIVE_GENERATION.md) — public summits as mortar; credit when live; stop new primals. Ops ledger: wateringHole `protocols/MORTAR_COOPERATIVE_INGEST.md`.

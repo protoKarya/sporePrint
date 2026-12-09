@@ -46,7 +46,7 @@ that formalizes this boundary as a classification protocol.
 Automated content extraction systems present a classification challenge: how to
 distinguish scrapers from browsers when surface identifiers (IP addresses,
 User-Agent strings) are trivially spoofed. Previous work in this system
-([baseCamp 43](/science/43_fleet_population_genetics/)) established a biological
+([baseCamp 43](@/science/43_fleet_population_genetics.md)) established a biological
 taxonomy of web visitors using Kingdom → Species classification. Unsupervised
 validation confirmed the taxonomy was correct but coarse — 14 natural clusters
 where we assumed 3 kingdoms.
@@ -296,7 +296,7 @@ One bit. Declared or silent. F = 103,308.
 
 **See also:**
 
-- [baseCamp 43 — Fleet Population Genetics](/science/43_fleet_population_genetics/) — unsupervised clustering that discovered the boundary
-- [Antidote Titration](/methodology/antidote-titration/) — defense curve modulated by declaration status
-- [scyBorg Binary Genetic Bulwark](/methodology/scyborg-binary-genetic-bulwark/) — the defense framework this protocol extends
+- [baseCamp 43 — Fleet Population Genetics](@/science/43_fleet_population_genetics.md) — unsupervised clustering that discovered the boundary
+- [Antidote Titration](@/methodology/antidote-titration.md) — defense curve modulated by declaration status
+- [scyBorg Binary Genetic Bulwark](@/methodology/scyborg-binary-genetic-bulwark.md) — the defense framework this protocol extends
 - [gorilla.primals.eco](https://gorilla.primals.eco/methodology/declaration-protocol/) — accountability application

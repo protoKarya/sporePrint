@@ -57,4 +57,4 @@ Open data can replace institutional access — no weather station networks, no l
 
 ## baseCamp Papers
 
-Papers 03, 06, 08, 12 — see [baseCamp Science](/science/) for full list.
+Papers 03, 06, 08, 12 — see [baseCamp Science](@/science/_index.md) for full list.

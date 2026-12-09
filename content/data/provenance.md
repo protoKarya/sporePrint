@@ -190,4 +190,4 @@ Every dataset in the [catalog](/data/) went through this exact pipeline.
 
 - [Data Braids Index](/data/) — browse all braided datasets
 - [Verify a pseudoSpore](/pseudospore/verify/) — step-by-step verification
-- [Provenance Pipeline](/lab/provenance-pipeline/) — lab notebook with test results
+- [Provenance Pipeline](@/lab/provenance-pipeline.md) — lab notebook with test results

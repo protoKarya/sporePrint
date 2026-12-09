@@ -53,14 +53,14 @@ primalSpring is the meta-spring. It doesn't do science itself — it validates t
 
 | # | Notebook | Focus |
 |---|----------|-------|
-| 01 | [Composition Validation](/lab/notebooks/01-composition-validation/) | Deploy graphs, bond types, profiles, discovery tiers |
-| 02 | [Benchmark Comparison](/lab/notebooks/02-benchmark-comparison/) | Rust vs Python timing, energy, guidestone phases |
-| 03 | [Ecosystem Evidence](/lab/notebooks/03-ecosystem-evidence/) | 85 experiments, gap resolution, security timeline |
-| 04 | [Cross-Spring Connections](/lab/notebooks/04-cross-spring-connections/) | Primal consumption matrix, ecosystem flows, sporePrint readiness |
-| 05 | [BTSP Security Deep Dive](/lab/notebooks/05-btsp-security-deep-dive/) | Per-primal posture, convergence arc, discovery hierarchy |
+| 01 | [Composition Validation](@/lab/notebooks/01-composition-validation.md) | Deploy graphs, bond types, profiles, discovery tiers |
+| 02 | [Benchmark Comparison](@/lab/notebooks/02-benchmark-comparison.md) | Rust vs Python timing, energy, guidestone phases |
+| 03 | [Ecosystem Evidence](@/lab/notebooks/03-ecosystem-evidence.md) | 85 experiments, gap resolution, security timeline |
+| 04 | [Cross-Spring Connections](@/lab/notebooks/04-cross-spring-connections.md) | Primal consumption matrix, ecosystem flows, sporePrint readiness |
+| 05 | [BTSP Security Deep Dive](@/lab/notebooks/05-btsp-security-deep-dive.md) | Per-primal posture, convergence arc, discovery hierarchy |
 
 ## See Also
 
-- [Validation Summary](/lab/primalspring-validation-summary/) — full status with metrics
-- [NUCLEUS Architecture](/architecture/nucleus-architecture/) — how primals compose
-- [Deployment Model](/architecture/deployment-model/) — plasmidBin and BYOB composition
+- [Validation Summary](@/lab/primalspring-validation-summary.md) — full status with metrics
+- [NUCLEUS Architecture](@/architecture/NUCLEUS_ARCHITECTURE.md) — how primals compose
+- [Deployment Model](@/architecture/DEPLOYMENT_MODEL.md) — plasmidBin and BYOB composition

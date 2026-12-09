@@ -72,6 +72,6 @@ Making uncertainty a first-class citizen (not an afterthought) forced every spri
 
 ## baseCamp Papers
 
-Papers 01, 02, 03, 04, 05, 06, 07, 10, 12, 16 — see [baseCamp Science](/science/) for full list.
+Papers 01, 02, 03, 04, 05, 06, 07, 10, 12, 16 — see [baseCamp Science](@/science/_index.md) for full list.
 
 groundSpring contributes uncertainty quantification to every baseCamp paper. The papers listed are those where groundSpring methods are directly cited.

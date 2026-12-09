@@ -202,5 +202,22 @@ one that isn't running.
 
 ---
 
+## Steam Frame aperture (HUD)
+
+Three clocks on the interaction surface. Time is local.
+
+| Clock | State | Steam Frame |
+|-------|-------|-------------|
+| **User** local private | **0** wave · *is* | mold / loam behind |
+| **Artisan** Zulu UTC | **1** photon · *was* | GIS IMAGE in front |
+| **Human** hyper-local | **null** · *will* / walk | **!** hinge · unlogged seasons |
+
+Defense stays in present tense: verify *is* against *was*. Never compute *will be*.  
+[+season] deposits from null-time — the clock that isn’t running.
+
+Mouth: `hud-aperture-cross.js` · TRUE LOCAL · [accum≠grow](https://protokarya.github.io/sporePrint/cogen/accumulation-not-growth/) · [null-is-bang](https://protokarya.github.io/sporePrint/cogen/null-is-bang/)
+
+---
+
 *Artisan · October 8, 2026 · six entries now · the clock that isn't
 running is the one producing all the work*

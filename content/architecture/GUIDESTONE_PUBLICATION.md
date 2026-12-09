@@ -56,7 +56,7 @@ cargo build --release --manifest-path crates/spore-validate/Cargo.toml
 ./crates/spore-validate/target/release/spore-validate certify --emit
 ```
 
-If the `graph_merkle` in your locally generated manifest matches the one at [/certification/manifest.json](/certification/manifest.json), the entity graph is exactly as published. No trust required — only verification.
+If the `graph_merkle` in your locally generated manifest matches the one at [/certification/manifest.json](https://protokarya.github.io/sporePrint/certification/manifest.json), the entity graph is exactly as published. No trust required — only verification.
 
 ## The Manifest
 
@@ -90,7 +90,7 @@ The Merkle root is computed by sorting all edges as `source:target:relation` str
 
 ## Relationship to the Knowledge Topology
 
-Self-certification and the [typed entity graph](/architecture/renvois-knowledge-topology/) are complementary:
+Self-certification and the [typed entity graph](@/architecture/RENVOIS_KNOWLEDGE_TOPOLOGY.md) are complementary:
 
 - The **entity graph** declares what connections *exist* between ideas
 - The **certification manifest** *proves* those connections haven't been tampered with

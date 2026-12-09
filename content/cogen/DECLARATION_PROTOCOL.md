@@ -119,4 +119,22 @@ and it has the highest F-ratio in the system.
 
 ---
 
+## Steam Frame aperture (HUD)
+
+Reciprocal handshake on the interaction surface. Not a gate.
+
+| Bit | Meaning | Steam Frame |
+|-----|---------|-------------|
+| **DECLARED** | act of declaring · F ≫ content | green outline on IMAGE · handshake |
+| **SILENT** | noted, not punished | dashed red · ask remains open |
+| **HUD first** | system declares law / Accept-CH | chrome · `data-hud-declared` |
+| **content** | lang/plat accepted as-is | noise vs the one bit |
+
+Ethic: accept any declaration · notice silence · handshake ≠ gate.  
+Nest with [3-membranes](https://protokarya.github.io/sporePrint/cogen/three-nested-membranes/): beacon often silent; family/sovereign declare.
+
+Mouth: `hud-aperture-cross.js` · [null-is-bang](https://protokarya.github.io/sporePrint/cogen/null-is-bang/) · [key=equals](https://protokarya.github.io/sporePrint/cogen/the-key-is-the-equals/)
+
+---
+
 *Artisan · October 8, 2026*

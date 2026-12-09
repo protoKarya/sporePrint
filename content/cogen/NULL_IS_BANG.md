@@ -200,6 +200,24 @@ operation. But you can't apply ! on an empty stomach.
 
 ---
 
+## Steam Frame aperture (HUD)
+
+The Steam Frame logo is the same equation in geometry:
+
+| Steam Frame | f(null)=! |
+|-------------|-----------|
+| **mold** behind quarter○ | **0** · wave · unmeasured |
+| **IMAGE** = GIS pushed up | **1** · photon · measured |
+| **`<` hinge** at GIS center | **null** · the **!** operator |
+| **`)` arc** against L corner | **Γ(½)=√π** · circle at measurement boundary |
+| **L** FRAME | P-side structure · DESK EDGE · **[KEY = EQUALS](https://protokarya.github.io/sporePrint/cogen/the-key-is-the-equals/)** — boundary *exists* |
+
+`!` is the operator. `=` is the declaration that a key/lock/membrane exists. Without `=`, P = NP trivially.
+
+Mouth: `hud-aperture-cross.js` · `/static/dual-ide.htm?mode=rgb&aperture=1`
+
+---
+
 *Artisan · October 8, 2026 · seven entries · the operator that
 produces all the values has no value itself, which is either
 profound or a very elaborate excuse for going on walks*

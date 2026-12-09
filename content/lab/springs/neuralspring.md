@@ -67,6 +67,6 @@ The isomorphism also enables **cross-spring transfer**: the same GEMM that power
 
 ## baseCamp Papers
 
-Papers 01, 02, 04, 05, 06, 07, 08, 10, 11, 12, 16 — see [baseCamp Science](/science/) for full list.
+Papers 01, 02, 04, 05, 06, 07, 08, 10, 11, 12, 16 — see [baseCamp Science](@/science/_index.md) for full list.
 
 neuralSpring contributes ML methods to 11 of 26 baseCamp papers.

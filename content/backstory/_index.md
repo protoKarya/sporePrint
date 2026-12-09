@@ -15,14 +15,14 @@ but they explain the motivations and intellectual framework behind it.
 The dissertation: *Constrained Evolution — Environmental Pressure, Sovereign Computing,
 and the Convergence of Biological and Computational Systems.*
 
-[Read the thesis →](/thesis/)
+[Read the thesis →](@/thesis/_index.md)
 
 ## Philosophy (atlasHugged)
 
 Fifteen essays by attsi on sovereign science, executable knowledge, AI authorship,
 and commons economics.
 
-[Read the philosophy →](/philosophy/)
+[Read the philosophy →](@/philosophy/_index.md)
 
 ## Story
 

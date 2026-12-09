@@ -105,4 +105,4 @@ See [lithoSpore guideStone Artifact](@/guidestone/lithospore_artifact.md) for fu
 
 ## baseCamp Papers
 
-Paper 02 (Frozen Fossil Record, LTEE extension) — see [baseCamp Science](/science/) for full list.
+Paper 02 (Frozen Fossil Record, LTEE extension) — see [baseCamp Science](@/science/_index.md) for full list.

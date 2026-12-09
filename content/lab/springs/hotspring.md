@@ -60,4 +60,4 @@ Eliminating CUDA forced Vulkan, which exposed `SHADER_F64` on consumer GPUs. Eli
 
 ## baseCamp Papers
 
-Papers 07, 10, 15, 25 — see [baseCamp Science](/science/) for full list.
+Papers 07, 10, 15, 25 — see [baseCamp Science](@/science/_index.md) for full list.

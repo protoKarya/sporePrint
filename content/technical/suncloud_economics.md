@@ -42,7 +42,7 @@ Every joule used twice. The cloud is someone else's NVMe. The sun is free.
 ## Related
 
 - [Thermal Sovereignty](/vision/thermal-sovereignty-building) — No waste heat, GPU exhaust → sand → hot water → food
-- [Hardware Cost Analysis](/technical/hardware-cost-analysis) — $0.044/run sovereign vs $50-500 cloud
+- [Hardware Cost Analysis](@/technical/HARDWARE_COST_ANALYSIS.md) — $0.044/run sovereign vs $50-500 cloud
 - [lansingScuffle](/vision/lansing-scuffle) — 464K SF wartime factory, 8 MW, $158/mo entry
-- [HADR Invitation](/outreach/hadr-invitation) — Human-Augmented Digital Reality: φ on every surface
+- [HADR Invitation](@/outreach/hadr_invitation.md) — Human-Augmented Digital Reality: φ on every surface
 - [Interactive Visualization](http://192.168.4.244:3000/gaia/agentReagents/raw/branch/main/suncloud-economics.html) — Sliders for compression, dedup, energy sources

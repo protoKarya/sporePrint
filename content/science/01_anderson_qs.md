@@ -236,7 +236,7 @@ At the same species diversity J, different autoinducers (AHL, AI-2, CAI-1)
 see different effective disorder based on their chemistry. The soil membrane
 selects which QS circuits work based on signal chemistry, not just diversity.
 
-See: [baseCamp 39 — Selective Permeability](/science/39-selective-permeability-anderson/).
+See: [baseCamp 39 — Selective Permeability](https://sporeprint.primals.eco/science/39-selective-permeability-anderson/).
 
 ## 7. neuralSpring Connections
 

@@ -77,7 +77,7 @@ surrogate models · swarm robotics · transformers · WDM ensemble
 Every experiment validated in neuralSpring becomes a capability that other
 primals can compose through the BYOB pattern.
 
-**Where to find it:** [neuralSpring validation summary](/lab/neuralspring-validation-summary/)
+**Where to find it:** [neuralSpring validation summary](@/lab/neuralspring-validation-summary.md)
 
 ---
 
@@ -111,7 +111,7 @@ canine gut Anderson, feline hyperthyroid, equine laminitis
 real person's health. The veterinary experiments model real animals. This is
 not academic exercise — it is sovereign scientific computing applied to life.
 
-**Where to find it:** [healthSpring validation summary](/lab/healthspring-validation-summary/)
+**Where to find it:** [healthSpring validation summary](@/lab/healthspring-validation-summary.md)
 
 ---
 
@@ -159,7 +159,7 @@ identified three critical gaps in EPA Method 1633A:
 expertise is encoded in `domain/JONES_DOMAIN_EXPERTISE_MAY2026.md`. The
 architecture is the ancestor even when no code was written.
 
-**Where to find it:** [blueFish product page](/products/blueFish/)
+**Where to find it:** [blueFish product page](@/products/blueFish.md)
 
 ---
 
@@ -167,12 +167,12 @@ architecture is the ancestor even when no code was written.
 
 **lithoSpore** (71d, 92 commits, 246 tests) — Self-proving LTEE validation
 artifact. Gossip injection via ant colony activation. The pseudoSpore format
-that initioChem consumes. [Product page](/products/lithoSpore/)
+that initioChem consumes. [Product page](@/products/lithoSpore.md)
 
 **esotericWebb** (71d, 70 commits, 485 tests) — A bounded narrative CRPG.
 **Still live at [webb.primals.eco](https://webb.primals.eco).** The game engine
 serves pages even while the repo sleeps. The protein is still folded.
-[Product page](/products/esotericWebb/)
+[Product page](@/products/esotericWebb.md)
 
 **projectFOUNDATION** (71d, 92 commits, 239 tests) — 33 datasets, 362 GB.
 PDB mirror (88 GB), UniProt, ChEMBL, NCBI taxonomy. The data lake that
@@ -180,19 +180,19 @@ every spring drinks from. The full catalog is in `data/data_catalog.toml`.
 
 **initioChem** (95d, 2 commits) — First consumer of lithoSpore's pseudoSpore
 format. Proved the pack/unpack round-trip works. The consumer IS the validation.
-[Product page](/products/initioChem/)
+[Product page](@/products/initioChem.md)
 
 **tideGlass** (71d, 14 commits) — Sovereign GPS platform with GPU shaders and
 petalTongue visualization. Early but the content.query protocol is real.
-[Product page](/products/tideglass/)
+[Product page](@/products/tideglass.md)
 
 **helixVision** (145d, seed) — Sovereign 16S/WGS genomics pipeline design.
 MinION to taxonomy without QIIME2 or Python. Architecture only.
-[Product page](/products/helixVision/)
+[Product page](@/products/helixVision.md)
 
 **coralForge** (empty locally) — The unfertilized egg. The private
 syntheticChemistry version holds AlphaFold2/3 structure prediction in f64
-validated against NumPy. [Product page](/products/coralforge/)
+validated against NumPy. [Product page](@/products/coralforge.md)
 
 ---
 

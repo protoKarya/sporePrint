@@ -27,7 +27,7 @@ Every tool — every mathematical operation, every interface, every instrument �
 | **Wedge** | ∧ | NULL | Wedge | Creates a gap. Opens a new dimension. |
 | **Arc** | ⌒ | WILL-BE | Lever | Rotation. The carry. The walk around the circle. |
 
-These map directly to [coGen 28: Buttons, Dials, Levers, and the Wedge](/science/buttons-dials-levers-wedge/) — the four interaction epitopes. The novelty here: we apply them to arithmetic itself. Math is not abstract. Math is four physical tools applied to numbers.
+These map directly to [coGen 28: Buttons, Dials, Levers, and the Wedge](https://sporeprint.primals.eco/science/buttons-dials-levers-wedge/) — the four interaction epitopes. The novelty here: we apply them to arithmetic itself. Math is not abstract. Math is four physical tools applied to numbers.
 
 ---
 
@@ -70,7 +70,7 @@ When counting exceeds the base, the digit **bounces** to the next position:
 
 **Base π**: You can NEVER reach the boundary cleanly. After 3 counts, you're at 3/π = 0.9549... of the circle. You're 0.0451 short. That 0.0451 is the irrational remainder. In base π, the bounce never aligns. **That IS the point.**
 
-This connects to [Paper 85: Why They Divided](/science/why-they-divided/): the 12-hour clock uses base 12 because 12 bounces cleanly into 2, 3, 4, 6 sub-divisions. But π never bounces cleanly into anything. The remainder is always there. The remainder is where the novel lives.
+This connects to [Paper 85: Why They Divided](https://sporeprint.primals.eco/science/why-they-divided/): the 12-hour clock uses base 12 because 12 bounces cleanly into 2, 3, 4, 6 sub-divisions. But π never bounces cleanly into anything. The remainder is always there. The remainder is where the novel lives.
 
 ---
 

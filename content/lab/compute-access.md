@@ -14,7 +14,7 @@ springs = ["primalspring"]
 
 As of 27 November 2026 the JupyterHub cannot be reached. The relay path described below is not in service, and `lab.primals.eco` shows the Gaia home page instead of the hub. This page describes the lab as it was set up and ran. Until it is back:
 
-- the notebooks published from it are at [/lab/notebooks/](/lab/notebooks/), with their outputs;
+- the notebooks published from it are at [/lab/notebooks/](@/lab/notebooks/_index.md), with their outputs;
 - one experiment needs no account at all and runs in your own browser: [the Anderson model](https://primals.eco/static/anderson.html);
 - the whole system can be stood up on your own machine: [Reproduce Results](@/lab/reproduce.md).
 
@@ -93,7 +93,7 @@ The path from browser to notebook was fully sovereign: DNS → golgi TLS → Wir
 
 ## Connection to sporePrint
 
-Selected notebooks from the shared workspace are elevated to [primals.eco/lab/](/lab/) via the notebook rendering pipeline. The elevation process:
+Selected notebooks from the shared workspace are elevated to [primals.eco/lab/](@/lab/_index.md) via the notebook rendering pipeline. The elevation process:
 
 1. Researcher creates notebook in shared workspace
 2. Notebook is reviewed and tagged for publication
@@ -106,5 +106,5 @@ This connects live compute to the public evidence record.
 ## Related
 
 - [Reproduce Results](@/lab/reproduce.md) — step-by-step reproduction guide
-- [Provenance Pipeline](/lab/provenance-pipeline/) — how results are tracked and verified
+- [Provenance Pipeline](@/lab/provenance-pipeline.md) — how results are tracked and verified
 - [Sovereign Compute Sharing](https://github.com/ecoPrimals/wateringHole/blob/main/compute-sharing/SOVEREIGN_COMPUTE_SHARING.md) — the full architecture spec

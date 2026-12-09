@@ -65,6 +65,6 @@ The outward projection of guerillaGorilla:
 
 ### Related
 
-- [Signal Sensing & Receptor](/methodology/signal-sensing-receptor/) — the behavioral detection layer
+- [Signal Sensing & Receptor](@/methodology/signal-sensing-receptor.md) — the behavioral detection layer
 - [detroit.primals.eco](https://detroit.primals.eco) — the living evidence library
 - [signal.primals.eco](https://signal.primals.eco) — the defense billboard

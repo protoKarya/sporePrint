@@ -95,7 +95,7 @@ Every relay connection is a behavioral observation point. Not your identity — 
 
 This observation density feeds a condensed matter physics model that describes how signals propagate through disordered media. The relay is a selective membrane: it learns to distinguish benign traffic from hostile scanners without inspecting content. Your use makes the membrane smarter. This is commensalism — you relay safely, we learn faster.
 
-The science: [baseCamp 47 — Nested Relay Privacy](/science/47_nested_relay_privacy/) and [baseCamp 43 — Selective Permeability](/science/43_selective_permeability_anderson/).
+The science: [baseCamp 47 — Nested Relay Privacy](@/science/47_nested_relay_privacy.md) and [baseCamp 43 — Selective Permeability](@/science/43_selective_permeability_anderson.md).
 
 ---
 

@@ -72,8 +72,8 @@ Interactive Jupyter notebooks that visualize wetSpring's frozen experiment data:
 - **04 — Cross-Spring Connections**: 79 barraCuda primitives, constraint-driven discoveries
 - **05 — Soil Anderson Deep Dive**: Track 4 domain exemplar, QS-pore geometry, chemotaxis
 
-Clone the repository, `cd notebooks/`, `jupyter lab`. Or access via [JupyterHub](/lab/compute-access/).
+Clone the repository, `cd notebooks/`, `jupyter lab`. Or access via [JupyterHub](@/lab/compute-access.md).
 
 ## baseCamp Papers
 
-Papers 01, 03, 04, 05, 06 — see [baseCamp Science](/science/) for full list.
+Papers 01, 03, 04, 05, 06 — see [baseCamp Science](@/science/_index.md) for full list.

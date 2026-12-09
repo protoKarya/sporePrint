@@ -12,9 +12,9 @@ written while ecoPrimals was being built. Now that NUCLEUS runs on live hardware
 serve as historical context rather than active documentation.
 
 **Looking for what's running?** Start here:
-- [Lab](/lab/) — science evidence and experiments
-- [Architecture](/architecture/) — live operational documentation
-- [Products](/products/) — deployed compositions
+- [Lab](@/lab/_index.md) — science evidence and experiments
+- [Architecture](@/architecture/_index.md) — live operational documentation
+- [Products](@/products/_index.md) — deployed compositions
 - [Get Started](/getting-started/) — deploy on your hardware
 
 ---
@@ -25,20 +25,20 @@ Foundation-marked pages within active sections. These concepts are proven and no
 evolving — the running system demonstrates them better than any document can.
 
 Browse foundation pages within:
-- [Architecture](/architecture/) — 29 design documents (coordination, transport, deployment models)
-- [Methodology](/methodology/) — 10 frameworks (AI constraints, mentoring models, publication theory)
-- [Products](/products/) — 4 retired/absorbed product descriptions
-- [Technical](/technical/) — 4 grant/teaching appendices
+- [Architecture](@/architecture/_index.md) — 29 design documents (coordination, transport, deployment models)
+- [Methodology](@/methodology/_index.md) — 10 frameworks (AI constraints, mentoring models, publication theory)
+- [Products](@/products/_index.md) — 4 retired/absorbed product descriptions
+- [Technical](@/technical/_index.md) — 4 grant/teaching appendices
 
 ## Complete Sections
 
 These sections are complete bodies of work, accessible at their original URLs:
 
-- [Outreach](/outreach/) — partnership invitations and community briefs (17 pages)
+- [Outreach](@/outreach/_index.md) — partnership invitations and community briefs (17 pages)
 - [Audience](/audience/) — guides for PIs, students, and builders (8 pages)
 - [Collaborators](/collaborators/) — collaboration models (4 pages)
 - [Glossary](/glossary/) — ecosystem terminology
-- [guideStone](/guidestone/) — self-certifying publication infrastructure (7 pages)
+- [guideStone](@/guidestone/_index.md) — self-certifying publication infrastructure (7 pages)
 - [Vision](/vision/) — long-term ecosystem vision (3 pages)
 
-See also: [Backstory](/backstory/) for the thesis, philosophy, and narrative.
+See also: [Backstory](@/backstory/_index.md) for the thesis, philosophy, and narrative.

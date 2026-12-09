@@ -67,6 +67,6 @@ The Doom raycaster exists not as entertainment but as validation: can the same G
 
 ## baseCamp Papers
 
-Papers 17, 18, 19, 20, 21, 22, 26 — see [baseCamp Science](/science/) for full list.
+Papers 17, 18, 19, 20, 21, 22, 26 — see [baseCamp Science](@/science/_index.md) for full list.
 
 ludoSpring contributes to 7 baseCamp papers spanning game science, provenance economics, and sovereign sample tracking.

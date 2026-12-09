@@ -461,7 +461,7 @@ Anderson-augmented MATRIX scores (nS-605, 6 candidates scored)
    (all modes see d_eff → 3, everything passes). **Loss of selectivity IS
    the disease.** Treatment response can be tracked as S recovering toward 1.
    The selectivity metric S = max(P) − min(P) quantifies barrier health
-   as a single number. See: [baseCamp 39 — Selective Permeability](/science/39-selective-permeability-anderson/).
+   as a single number. See: [baseCamp 39 — Selective Permeability](https://sporeprint.primals.eco/science/39-selective-permeability-anderson/).
 
 ---
 

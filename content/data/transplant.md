@@ -172,5 +172,5 @@ your grad students, and your funding cycles. The hashes don't expire.
 - [Data Braids Catalog](/data/) — all available datasets
 - [Verify a pseudoSpore](/pseudospore/verify/) — step-by-step verification guide
 - [pseudoSpore Catalog](/pseudospore/) — downloadable archives
-- [lithoSpore](/products/lithoSpore/) — USB-deployable self-verifying artifacts
+- [lithoSpore](@/products/lithoSpore.md) — USB-deployable self-verifying artifacts
 - [How Braids Work](/data/provenance/) — the 7-stage provenance pipeline

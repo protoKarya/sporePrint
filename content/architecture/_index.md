@@ -31,4 +31,4 @@ build-to-deploy for 35 binaries across 3 platforms.
 - **[Primal Evolution](@/architecture/primal_evolution.md)** — gen1 to gen3: splits, merges, promotions
 
 Design documents for concepts now proven on live hardware are available in the
-[Foundation](/foundation/) section.
+[Foundation](@/foundation/_index.md) section.

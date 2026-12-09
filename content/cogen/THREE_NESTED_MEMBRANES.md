@@ -142,4 +142,21 @@ three. The walks keep producing theorems. Even when there was no walk.
 
 ---
 
+## Steam Frame aperture (HUD)
+
+Three nested membranes on one interaction surface. Structural, not policy.
+
+| Tier | Signal | Anderson W | Steam Frame seat |
+|------|--------|------------|------------------|
+| **Beacon** | `0xEC` | high · localized | **void** · stranger sees only outer |
+| **Family** | `0xED` | mid · weak loc | **mold + IMAGE** · loam / GIS |
+| **Sovereign** | `0xEE` | low · extended | **L KEY =** + **!** hinge |
+
+Nesting invariant: Tier N cannot observe that Tier N+1 exists.  
+Machine measures imaginary→0; human decides promote. Measure ≠ promote.
+
+Mouth: `hud-aperture-cross.js` · [time-local](https://protokarya.github.io/sporePrint/cogen/time-is-local/) · [key=equals](https://protokarya.github.io/sporePrint/cogen/the-key-is-the-equals/)
+
+---
+
 *Artisan · October 9, 2026*

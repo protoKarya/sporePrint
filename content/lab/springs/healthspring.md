@@ -60,4 +60,4 @@ The testosterone-gut axis (Exp037) bridges microbiome diversity and endocrine ou
 
 ## baseCamp Papers
 
-Paper 13 — see [baseCamp Science](/science/) for full list.
+Paper 13 — see [baseCamp Science](@/science/_index.md) for full list.

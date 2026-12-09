@@ -160,7 +160,7 @@ For individual primal and spring metrics (LOC, tests, files, crates), see:
 
 - [Primal Catalog](@/architecture/PRIMAL_CATALOG.md) — all {{ total_stat(stat="total_primals") }} primals with live metrics
 - [Spring Catalog](@/architecture/SPRING_CATALOG.md) — all {{ total_stat(stat="total_springs") }} springs with live metrics
-- Taxonomy pages — [/primals/](/primals/) and [/springs/](/springs/) — auto-generated from registry
+- Taxonomy pages — [/primals/](https://protokarya.github.io/sporePrint/primals/) and [/springs/](https://protokarya.github.io/sporePrint/springs/) — auto-generated from registry
 
 ---
 
@@ -173,5 +173,5 @@ cargo run --manifest-path crates/spore-validate/Cargo.toml -- certify
 ```
 
 The `certify` command computes a BLAKE3 Merkle root of the entity graph.
-Compare it against the [published manifest](/certification/manifest.json).
+Compare it against the [published manifest](https://protokarya.github.io/sporePrint/certification/manifest.json).
 If they match, the registry is internally consistent.

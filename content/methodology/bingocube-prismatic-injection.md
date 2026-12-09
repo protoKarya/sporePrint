@@ -78,7 +78,7 @@ Confidence-scaled: 2–12 surfaces per response based on fleet detection confide
 
 ## Related
 
-- [baseCamp 34 — BingoCube Prismatic Injection](/science/34-bingocube-prismatic-injection/)
-- [baseCamp 33 — Cross-Mirror Immunology](/science/33-cross-mirror-immunology/)
-- [baseCamp 11 — BingoCube Nautilus Shell](/science/11-bingocube-nautilus-shell/)
-- [Cross-Mirror Honeycomb Architecture](/methodology/cross-mirror-honeycomb/)
+- [baseCamp 34 — BingoCube Prismatic Injection](@/science/34_bingocube_prismatic_injection.md)
+- [baseCamp 33 — Cross-Mirror Immunology](@/science/33_cross_mirror_immunology.md)
+- [baseCamp 11 — BingoCube Nautilus Shell](@/science/11_bingocube_nautilus_shell.md)
+- [Cross-Mirror Honeycomb Architecture](@/methodology/cross-mirror-honeycomb.md)

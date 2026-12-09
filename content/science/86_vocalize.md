@@ -84,4 +84,4 @@ The remainder is the self — what cannot be reduced further IS the identity.
 ---
 
 *Paper 86 of the [ecoPrimal sporePrint](https://sporeprint.primals.eco). Wave 178.*
-*Companion to [Paper 85: Dead Is Food](/science/85-dead-is-food/).*
+*Companion to [Paper 85: Dead Is Food](@/science/85_dead_is_food.md).*

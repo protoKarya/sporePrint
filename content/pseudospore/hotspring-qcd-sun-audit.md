@@ -404,5 +404,5 @@ and have read this audit trail, here are the specific questions:
 - [arXiv Draft — Full Paper Text](/pseudospore/hotspring-qcd-sun-paper/)
 - [pseudoSpore Data + Provenance](/pseudospore/hotspring-qcd-sun/)
 - [How to Verify a pseudoSpore](/pseudospore/verify/)
-- [GPU Compute — Live Evidence](/lab/gpu-compute-live/)
+- [GPU Compute — Live Evidence](@/lab/gpu-compute-live.md)
 - [LaTeX Source](https://github.com/ecoPrimals/whitePaper/blob/main/subGen/lattice_qcd_consumer_gpu.tex)

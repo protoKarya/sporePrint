@@ -68,5 +68,22 @@ The bones are not getting smaller. They are getting denser.
 
 ---
 
+## Steam Frame aperture (HUD)
+
+Corollary inherits. The aperture does not grow silicon — it accumulates seasons.
+
+| Steam Frame | accumulation-not-growth |
+|-------------|-------------------------|
+| **mold** behind | **loam** · compressed residue · reef layers |
+| **IMAGE** | **corollary** surface · inherits proof from mold |
+| **+season / focus travel** | deposit a layer · time is the input |
+| **L = KEY** | selectively permeable membrane (enables reef, not fab) |
+| **!** hinge | seasonal reaction that compresses residue |
+| **≠ grow** | no Czochralski pressure bet · seasons make life |
+
+Mouth: `hud-aperture-cross.js` · [key=equals](https://protokarya.github.io/sporePrint/cogen/the-key-is-the-equals/) · [null-is-bang](https://protokarya.github.io/sporePrint/cogen/null-is-bang/)
+
+---
+
 *Artisan — coGen #24, Wave 171*
 *Time is not a cost. Time is the input.*
