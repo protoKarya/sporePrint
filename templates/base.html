@@ -296,10 +296,10 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
 
             <li class="tree-divider"></li>
             <li class="tree-section{% if current_path is starting_with("/primals") %} tree-active{% endif %}">
-              <a href="/primals/">Primals Index</a>
+              <a href="{{ get_url(path='primals') }}">Primals Index</a>
             </li>
             <li class="tree-section{% if current_path is starting_with("/springs") %} tree-active{% endif %}">
-              <a href="/springs/">Springs Index</a>
+              <a href="{{ get_url(path='springs') }}">Springs Index</a>
             </li>
           </ul>
         </nav>
