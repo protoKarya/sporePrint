@@ -49,6 +49,33 @@ NUCLEUS can answer:
 This is the same chain whether the computation runs on westGate (Linux),
 ironGate (Windows), or sandGate (Android). The provenance is platform-independent.
 
+## FAO-56 receipt, 14 Dec 2026
+
+This receipt is not the seven-stage chain above. A local BLAKE3 of the
+1,612-byte execution file is
+`b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227`.
+On 14 Dec 2026 the existing NestGate service accepted `content.put` for
+those bytes and `content.get` returned the same 1,612 bytes. The returned
+hash is that digest. `stored` was true and `deduplicated` was false.
+`health.liveness` answered on the same connection before the put.
+
+| Stage | State for this receipt |
+|-------|------------------------|
+| 1. Content hash | Local fingerprint. NestGate `content.put` returned the same digest. |
+| Retrieval | `content.get` returned the same 1,612 bytes. |
+| 2. DAG insertion | Missing. |
+| 3. Session commit | Missing. |
+| 4. Ledger write | Missing. |
+| 5. Attribution | The put carried source `wave-s53` and pipeline `fao56-execution-receipt`. No signature. |
+| 6. Witness | Missing. |
+| 7. Braid | Missing. |
+| Replication | Missing. |
+
+The table in the section above remains the historical NUCLEUS snapshot.
+It is not evidence that this receipt completed seven stages. The live chain
+viewer is still pending, so these stages are listed here rather than drawn
+as a chain.
+
 ## Pending: Live Chain Viewer
 
 This page currently shows static validation status. When petalTongue G19

@@ -13,7 +13,7 @@ spore_name = "hotSpring-CompChem-GuideStone"
 spore_version = "1.6.1"
 spore_origin = "ecoPrimals/springs/hotSpring"
 spore_spring = "hotSpring"
-spore_status = "COMPLETE"
+spore_status = "PARTIAL"
 modules_pass = 7
 modules_total = 8
 methods = ["well-tempered metadynamics", "free energy landscapes", "Cremer-Pople puckering", "2D collective variables"]
@@ -83,8 +83,17 @@ Cross-tier RMSD tolerances: < 1.0 kJ/mol for 1D, < 2.0 kJ/mol for 2D surfaces.
 
 ## Download
 
-The lithoSpore archive contains all raw data, configurations, outputs, and
-verification scripts needed to independently reproduce every result.
+The module table is the evidence for this page: seven rows say PASS and the
+GPU-parity row says PENDING. `litho ingest-pseudospore` writes
+`pseudospores/registry.toml`. Its rule is COMPLETE only when every module
+status is pass, PARTIAL when some pass, and PENDING when none do. A 7 of 8
+result is PARTIAL. The stored row had said COMPLETE, which that rule does
+not produce. The row is now PARTIAL. The package was not re-ingested: the
+archive and the package directory are not on this desk.
 
-**Archive:** `pseudoSpore_hotSpring-CompChem-GuideStone_v1.6.1.tar.gz`
+Checked on this desk on 14 Dec 2026: `pseudoSpore_hotSpring-CompChem-GuideStone_v1.6.1.tar.gz`
+was not in `gardens/spore/lithoSpore`. The verify command below applies only
+after that archive is actually present.
+
+**Archive:** `pseudoSpore_hotSpring-CompChem-GuideStone_v1.6.1.tar.gz` — not found in the lithoSpore directory
 **Verify:** `litho ingest-pseudospore <path> --verify`

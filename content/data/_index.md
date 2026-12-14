@@ -14,9 +14,9 @@ through the complete Provenance Trio pipeline. Every dataset has a
 ingested the data, when, from where, under what license, and the
 cryptographic chain proving it hasn't been tampered with.
 
-This is **proof of provenance over external data**. We didn't create it,
-but we can prove exactly what it is, where it came from, and that it's
-unmodified. The braid is the access and verification layer.
+The pages below keep the July 2026 catalog. Two snapshots sit on this page and they are not the same number: the opening line says 3.3 TB and 153 datasets, and the table below adds to about 362 GB. Neither figure was re-measured in this wave, and neither is a live gate count.
+
+A row marked FULL is that catalog's label. The JSON blocks on the dataset pages use a literal `...` where a BLAKE3 digest would be. Those blocks are illustrative shapes, not signed attestations, and missing digests are left missing. Availability words, when a later page needs them, stay separate: registered, historically validated, currently reachable, currently executable, offline, unknown. westGate was not required to read this catalog.
 
 **Want to take data with you?** See [Transplant — Carry the Data With You](/data/transplant/)
 for how pseudoSpores and lithoSpores let you carry data + provenance to

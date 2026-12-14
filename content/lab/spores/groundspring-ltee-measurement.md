@@ -36,14 +36,22 @@ checksums anchored via `LITHOSPORE_INGESTION_MANIFEST.toml`.
 
 | # | Module | Paper | Checks (Py/Rust) | Status |
 |---|--------|-------|-------------------|--------|
-| 1 | ltee-fitness | Wiser et al. 2013 (B2) | 9/9 + 10/10 | PENDING |
+| 1 | ltee-fitness | Wiser et al. 2013 (B2) | Rust 10/10 on the synthetic fixture, 14 Dec 2026 | PASS for this fixture only |
 | 2 | ltee-mutation | Barrick et al. 2009 (B1) | 8/8 + 8/8 | PENDING |
 | 3 | ltee-clonal | Good et al. 2017 (B3) | 8/8 + 8/8 | PENDING |
 | 4 | ltee-citrate | Blount et al. 2008/2012 (B4) | 8/8 + 8/8 | PENDING |
 | 5 | ltee-biobrick | Nat Comms 2024 (B6) | 7/7 + 34/34 | PENDING |
 
-**0 of 5 modules validated.** Awaiting groundSpring `cargo test` fix
-(`bingoCube/nautilus` dependency).
+The fitness fixture is on disk:
+`gardens/springs/groundSpring/control/ltee_fitness_dynamics/benchmark_ltee_fitness.json`
+(3,331 bytes). Its provenance says the trajectories are synthetic, built from
+published Wiser 2013 parameters, and that the real LTEE tables were not the
+input. On 14 Dec 2026 `validate_ltee_fitness` ran against that fixture and
+printed `TOTAL: 10/10 PASS, 0/10 FAIL`. Power-law won AIC and BIC. Jackknife
+SE(b) was inside the fixture bounds. The same seed repeated. The other four
+modules were not run. The pseudoSpore archive is still absent, so the package
+stays pending. The public instrument at `/ltee` returned HTTP 200. The missing
+file `/static/ltee.html` is a different route.
 
 ## Benchmark Baselines (29 domains)
 

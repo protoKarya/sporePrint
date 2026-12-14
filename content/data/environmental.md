@@ -23,10 +23,10 @@ multi-hazard analysis. Public domain datasets from US federal agencies.
 |-------|-------|
 | **Size** | 3.5 GB |
 | **Files** | 3 |
-| **Source** | [NOAA](https://www.ncbi.noaa.gov/pub/data/ghcn/daily/) |
+| **Source** | [NOAA NCEI GHCND](https://www.ncei.noaa.gov/pub/data/ghcn/daily/) |
 | **License** | Public Domain |
 | **Ingested** | July 29, 2026 |
-| **Provenance** | 5/5 FULL |
+| **Provenance** | illustrative shape; no digest recorded |
 | **Springs** | groundSpring, airSpring |
 
 Global Historical Climatology Network daily weather observations.
@@ -43,7 +43,11 @@ present.
 
 ### The Braid
 
-sweetGrass `braid.create` produced a W3C PROV-O JSON-LD attestation:
+The block below is an illustrative PROV-O shape from the July 2026 catalog.
+It is not a signed attestation. `eco:blake3_root` is the characters `...`,
+not a measured digest, and this wave does not invent one. Checked on 14 Dec
+2026: `https://www.ncei.noaa.gov/pub/data/ghcn/daily/` returned HTTP 200.
+`www.ncbi.noaa.gov` does not resolve. NCBI is a different agency.
 
 ```json
 {
@@ -51,7 +55,7 @@ sweetGrass `braid.create` produced a W3C PROV-O JSON-LD attestation:
   "@id": "urn:braid:noaa-ghcnd-westgate-20260729",
   "prov:wasGeneratedBy": {
     "@type": "prov:Activity",
-    "prov:used": "https://www.ncbi.noaa.gov/pub/data/ghcn/daily/",
+    "prov:used": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/",
     "prov:wasAssociatedWith": "did:eco:westgate"
   },
   "prov:wasAttributedTo": "did:eco:westgate",
@@ -74,7 +78,7 @@ sweetGrass `braid.create` produced a W3C PROV-O JSON-LD attestation:
 | **Source** | [USGS FDSN](https://earthquake.usgs.gov/fdsnws/event/1/) |
 | **License** | Public Domain |
 | **Ingested** | July 29, 2026 |
-| **Provenance** | 5/5 FULL |
+| **Provenance** | illustrative shape; no digest recorded |
 | **Springs** | groundSpring |
 
 Monthly earthquake catalog from the USGS FDSN web service. Magnitude,
@@ -88,7 +92,8 @@ location (lat/lon/depth), and focal mechanism for global seismic events.
 
 ### The Braid
 
-sweetGrass `braid.create` produced a W3C PROV-O JSON-LD attestation:
+Same rule as the NOAA block. The USGS service URL is the published FDSN
+endpoint. The JSON is an example. The ellipsis is not a hash.
 
 ```json
 {

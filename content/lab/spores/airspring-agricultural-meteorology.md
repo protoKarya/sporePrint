@@ -27,8 +27,17 @@ eight FAO-56 reference evapotranspiration methods plus Richards equation
 soil water transport, applied to the Michigan Crop Water Atlas (100 stations,
 80 years of daily NOAA GHCN-D observations).
 
-**Status:** pseudoSpore v1.0.0 emitted (568 KB, 278 files). Module validation
-pending — 62 benchmark baselines included. 1,446 Rust tests in spring workspace.
+**Status:** the package remains pending. The archive named below was not in
+`gardens/spore/lithoSpore` on 14 Dec 2026, and the six modules in the table
+were not re-run.
+
+One method inside the ET₀ row does have a later desk receipt. airSpring
+`compose_fao56` matched the Python FAO-56 benchmark 64/64, and the native
+historical reports were 005.715, 003.880, and 004.560. That receipt is
+`N:\wave-s-work\fao56-execution-receipt.json`. Its local BLAKE3 is
+`b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227`.
+NestGate did not store it. This does not validate Richards, dual Kc, the
+atlas, or GPU parity.
 
 ## Module Status
 
