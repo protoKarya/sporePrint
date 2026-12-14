@@ -1,0 +1,66 @@
+{
+  "method": "fao56_penman_monteith",
+  "arithmetic": "f64",
+  "entry": "airspring_barracuda::eco::evapotranspiration::compose_fao56",
+  "fields": [
+    {"name": "tmax_c", "unit": "°C", "min": -50, "max": 60, "required": true},
+    {"name": "tmin_c", "unit": "°C", "min": -50, "max": 60, "required": true},
+    {"name": "latitude_deg_n", "unit": "degrees north", "min": -90, "max": 90, "required": true},
+    {"name": "altitude_m", "unit": "m", "min": -500, "max": 9000, "required": true},
+    {"name": "day_of_year", "unit": "day", "min": 1, "max": 366, "required": true},
+    {"name": "sunshine_hours", "unit": "h", "min": 0, "max": 24, "required": false},
+    {"name": "krs", "unit": "1", "min": 0.1, "max": 0.25, "required": false},
+    {"name": "ea_kpa", "unit": "kPa", "min": 0, "max": 10, "required": false},
+    {"name": "rhmax_pct", "unit": "%", "min": 0, "max": 100, "required": false},
+    {"name": "rhmin_pct", "unit": "%", "min": 0, "max": 100, "required": false},
+    {"name": "u2_m_s", "unit": "m/s", "min": 0, "max": 40, "required": false},
+    {"name": "wind_speed_10m_km_h", "unit": "km/h", "min": 0, "max": 150, "required": false},
+    {"name": "t_month_c", "unit": "°C", "min": -50, "max": 60, "required": false},
+    {"name": "t_month_prev_c", "unit": "°C", "min": -50, "max": 60, "required": false}
+  ],
+  "presets": {
+    "Bangkok": {
+      "site": "Bangkok",
+      "tmax_c": 34.8,
+      "tmin_c": 25.6,
+      "ea_kpa": 2.85,
+      "u2_m_s": 2.0,
+      "sunshine_hours": 8.5,
+      "latitude_deg_n": 13.73,
+      "altitude_m": 2,
+      "day_of_year": 105,
+      "t_month_c": 30.2,
+      "t_month_prev_c": 29.2
+    },
+    "Uccle": {
+      "site": "Uccle",
+      "tmax_c": 21.5,
+      "tmin_c": 12.3,
+      "rhmax_pct": 84,
+      "rhmin_pct": 63,
+      "wind_speed_10m_km_h": 10,
+      "sunshine_hours": 9.25,
+      "latitude_deg_n": 50.8,
+      "altitude_m": 100,
+      "day_of_year": 187
+    },
+    "Lyon": {
+      "site": "Lyon",
+      "tmax_c": 26.6,
+      "tmin_c": 14.8,
+      "latitude_deg_n": 45.72,
+      "altitude_m": 200,
+      "day_of_year": 196,
+      "u2_m_s": 2.0,
+      "krs": 0.16
+    }
+  },
+  "companions": {
+    "note": "Recorded from the chair native binary and penman_monteith.py. The page does not display these as its own result.",
+    "paper_mm_day": {"Bangkok": 5.72, "Uccle": 3.88, "Lyon": 4.56},
+    "tolerance_mm_day": {"Bangkok": 0.15, "Uccle": 0.1, "Lyon": 0.15},
+    "native_mm_day": {"Bangkok": 5.7152653679955385, "Uccle": 3.8797046391079664, "Lyon": 4.559707801568142},
+    "python_mm_day": {"Bangkok": 5.716131108184756, "Uccle": 3.8802594471140064, "Lyon": 4.56041768703138},
+    "changed_sunshine_4_u2_1": {"native": 3.9950482960724853, "python": 3.9955106623197842}
+  }
+}

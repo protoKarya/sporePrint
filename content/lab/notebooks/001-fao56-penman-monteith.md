@@ -21,20 +21,36 @@ rendered_from = "001-fao56-penman-monteith.ipynb"
 
 **Executed 2026-12-14.** `control/fao56/penman_monteith.py` against the committed `benchmark_fao56.json` reported 64/64 PASS. That count is the three Chapter 4 examples plus the printed rows of Tables 2.3 and 2.4. Computed ET₀ was Bangkok 5.7161 mm/day against the paper's 5.72, Uccle 3.8803 against 3.88, and Lyon 4.5604 against 4.56. The comparison is the paper's printed precision, not a 1e-5 claim.
 
+The paragraph above is the historical Python reference. It is not a browser calculation. The staged instrument computes the same composition in airSpring (`f64`), including monthly soil heat when both month temperatures are present. A local preview of that instrument is at [the FAO-56 instrument](../../../instrument/index.html). Changing its inputs produces a new result. That result stays separate from the historical table on this page.
+
+The equation printed on this page uses \(T+273\). The historical airSpring composition uses \(T+273.15\). Both languages can now select either offset. The 64/64 count remains the Python comparison with the paper's printed precision, still using \(T+273\). A shared reporting field rounds only at the boundary, half away from zero, to thousandths. On the paper's rounded Bangkok intermediates, the two offsets produce 5.713380333629949 and 5.712515614432706 and the same report `005.713`. Equal reported figures are not numerical equivalence. The native receipt values report as `005.715`, `003.880`, and `004.560`.
+
+## Geographic references
+
+These are city-level reference locations from FAO-56 Chapter 4. The benchmark records latitude and altitude. It does not record longitude, so none is stated here. They are not surveyed station coordinates.
+
+| Example | Place | Latitude °N | Altitude m | Artifact |
+|---|---|---:|---:|---|
+| 17 | Bangkok | 13.73 | 2 | `fao56-example-17-bangkok` |
+| 18 | Uccle | 50.8 | 100 | `fao56-example-18-uccle` |
+| 20 | Lyon | 45.72 | 200 | `fao56-example-20-lyon` |
+
+The same three artifact identities are on the FootPrint static catalog. This page does not copy the equation implementation. Execution stays in airSpring `compose_fao56` and the WASM export `fao56_execute`.
+
 
 ## Theory
 
 FAO-56 Eq. 6 (mm day⁻¹):
 
-$$\mathrm{ET}_0 = \frac{0.408\,\Delta(R_n - G) + \gamma\,\frac{900}{T+273}\,u_2\,(e_s - e_a)}{\Delta + \gamma(1 + 0.34\,u_2)}$$
+$$\mathrm{ET}_0 = \frac{0.408\\,\Delta(R_n - G) + \gamma\\,\frac{900}{T+273}\\,u_2\\,(e_s - e_a)}{\Delta + \gamma(1 + 0.34\\,u_2)}$$
 
 Saturation vapour pressure (Eq. 11):
 
-$$e^\circ(T) = 0.6108\,\exp\left(\frac{17.27\,T}{T + 237.3}\right)$$
+$$e^\circ(T) = 0.6108\\,\exp\left(\frac{17.27\\,T}{T + 237.3}\right)$$
 
 Slope of the curve (Eq. 13):
 
-$$\Delta = \frac{4098\,e^\circ(T)}{(T + 237.3)^2}$$
+$$\Delta = \frac{4098\\,e^\circ(T)}{(T + 237.3)^2}$$
 
 
 ```python

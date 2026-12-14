@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FAO-56 instrument</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #12141a; color: #e8e6e3; font: 16px/1.45 "Segoe UI", sans-serif; }
+    main { max-width: 980px; margin: 0 auto; padding: 24px; }
+    h1 { font-size: 1.4rem; }
+    fieldset { border: 1px solid #3a3f4b; margin: 12px 0; }
+    label { display: block; margin: 6px 0; }
+    input { width: 8rem; background: #1c2030; color: #e8e6e3; border: 1px solid #5c6578; }
+    button { margin-right: 8px; }
+    .panel { background: #1c2030; padding: 12px; margin: 12px 0; }
+    svg, canvas { width: 100%; height: auto; background: transparent; }
+    table { border-collapse: collapse; }
+    td, th { border-bottom: 1px solid #3a3f4b; padding: 4px 8px; text-align: right; }
+    td:first-child, th:first-child { text-align: left; }
+    pre { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>FAO-56 instrument</h1>
+  <p>This page calls <code>fao56_execute</code> in the airSpring WASM module. The chart is petalTongue drawing those results. It does not display the historical 64/64 table.</p>
+  <div id="status">Computation is off. The table below is the recorded run.</div>
+  <fieldset>
+    <legend>Station request</legend>
+    <div id="fields"></div>
+    <p>
+      <button type="button" id="bangkok">Bangkok</button>
+      <button type="button" id="uccle">Uccle</button>
+      <button type="button" id="lyon">Lyon</button>
+      <button type="button" id="compute">Compute from these inputs</button>
+    </p>
+  </fieldset>
+  <div class="panel">
+    <p id="form-result">Form result pending.</p>
+    <p id="comparison"></p>
+  </div>
+  <h2>Computed ET₀ (mm/day)</h2>
+  <div id="chart"></div>
+  <h2>Same numbers, physics palette</h2>
+  <div id="chart-dark"></div>
+  <h2>WebGL of the agriculture chart</h2>
+  <canvas id="gl" width="800" height="600"></canvas>
+  <p id="webgl-proof"></p>
+  <h2>Description</h2>
+  <pre id="description"></pre>
+  <p><button type="button" id="save">Export receipt</button></p>
+</main>
+  <h2>Recorded results</h2>
+  <p>These values were computed earlier in airSpring f64 and checked against the WASM module. They are readable with JavaScript off. Computation stays off until you ask for it.</p>
+  <table>
+    <thead><tr><th>Station</th><th>ET0 mm/day</th><th>Soil heat</th></tr></thead>
+    <tbody>
+      <tr><td>Bangkok</td><td>5.7152653679955385</td><td>0.14 monthly</td></tr>
+      <tr><td>Uccle</td><td>3.8797046391079664</td><td>0 daily</td></tr>
+      <tr><td>Lyon</td><td>4.559707801568142</td><td>0 daily</td></tr>
+    </tbody>
+  </table>
+  <p><button type="button" id="activate-computation">Activate computation</button></p>
+  <p id="activation-state">Computation is off.</p>
+<script>
+document.getElementById("activate-computation").addEventListener("click", () => {
+  if (document.querySelector("script[data-fao-activate]")) return;
+  const node = document.createElement("script");
+  node.type = "module";
+  node.src = "activate.mjs";
+  node.dataset.faoActivate = "1";
+  document.body.appendChild(node);
+  document.getElementById("activation-state").textContent = "Loading the composition.";
+});
+</script>
+
+</body>
+</html>

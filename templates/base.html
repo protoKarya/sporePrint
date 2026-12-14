@@ -61,6 +61,7 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
   <link rel="stylesheet" href="{{ get_url(path='css/main.css') }}">
   {% if config.build_search_index %}
   <link rel="stylesheet" href="{{ get_url(path='search.css', trailing_slash=false) }}">
+  <link rel="stylesheet" href="{{ get_url(path='vendor/katex/katex.min.css', trailing_slash=false) }}">
   {% endif %}
   <meta name="keywords" content="ecoPrimals, ecoPrimal, ecoprimals, sovereign scientific computing, self-hosted scientific computing, GPU accelerated DADA2, WGSL f64 scientific computing, lattice QCD consumer GPU, self-hosted bioinformatics, scientific computing without CUDA, cross-vendor GPU compute, distributed scientific computing, reproducible scientific software, Rust scientific computing, WebGPU, pure Rust GPU computing, no CUDA alternative, self-hosted HPC, commodity GPU science, AGPL scientific software, vendor-agnostic GPU, open source scientific computing">
   <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='atom.xml') }}">
@@ -414,6 +415,21 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
         links.classList.toggle('open');
       });
     })();
+  </script>
+  <script src="{{ get_url(path='vendor/katex/katex.min.js', trailing_slash=false) }}"></script>
+  <script src="{{ get_url(path='vendor/katex/contrib/auto-render.min.js', trailing_slash=false) }}"></script>
+  <script>
+    if (window.renderMathInElement) {
+      renderMathInElement(document.body, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "\\[", right: "\\]", display: true },
+          { left: "\\(", right: "\\)", display: false }
+        ],
+        throwOnError: false,
+        output: "htmlAndMathml"
+      });
+    }
   </script>
   {# biomeOS HUD widget — shared observation bar across all primals.eco sites #}
   <script src="https://hud.primals.eco/js/hud-widget.js" defer></script>
