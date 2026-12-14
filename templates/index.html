@@ -50,40 +50,38 @@
     </div>
   </section>
 
-  {# ── Quick entry points ── #}
-  <section class="card-section" aria-label="Find your path">
-    <h2>Find Your Path</h2>
-    <p class="card-section-desc">Not sure where to start? Pick what matters to you.</p>
+  {# ── Scientific entry. A page is not a run. ── #}
+  <section class="card-section" aria-label="Scientific entry">
+    <h2>Start with the science</h2>
+    <p class="card-section-desc">A notebook is a worked method. A paper is a write-up. A dataset name is not the file. A spring is one domain and the code that tries to compute it. Opening a page does not run the method. Longer definitions live in the <a href="{{ get_url(path='@/glossary/_index.md') }}">glossary</a>.</p>
     <div class="audience-grid">
-      <a href="{{ get_url(path='@/pseudospore/_index.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Data">🧬</span>
-        <strong>Grab a pseudoSpore</strong>
-        <span>38.2 GB of real science data with full cryptographic provenance — download and verify</span>
+      <a href="{{ get_url(path='@/lab/notebooks/_index.md') }}" class="audience-card">
+        <strong>Explore science</strong>
+        <span>Worked methods, grouped by domain. Read the equation before the claim.</span>
       </a>
-      <a href="{{ get_url(path='@/lab/living-systems.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Live">🖥️</span>
-        <strong>See What's Running</strong>
-        <span>4 NUCLEUS gates, 35 depot binaries, live gate status</span>
-      </a>
-      <a href="{{ get_url(path='@/getting-started/_index.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Deploy">🛠️</span>
-        <strong>Deploy It Yourself</strong>
-        <span>NUCLEUS on commodity hardware — Linux, Windows, or Android</span>
-      </a>
-      <a href="{{ get_url(path='@/lab/_index.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Science">🔬</span>
-        <strong>Run the Science</strong>
-        <span>136 lab pages — genomics, QCD, pharmacometrics, GPU benchmarks</span>
+      <a href="{{ get_url(path='@/lab/notebooks/001-fao56-penman-monteith.md') }}" class="audience-card">
+        <strong>Run an experiment</strong>
+        <span>This site does not execute for you. FAO-56 has a recorded local pass against the 1998 paper. The lead-208 binding check is a recorded miss.</span>
       </a>
       <a href="{{ get_url(path='@/science/_index.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Papers">📄</span>
-        <strong>Read the Research</strong>
-        <span>{{ config.extra.totals.papers_reproduced }} baseCamp papers — executable, reproducible</span>
+        <strong>Read research</strong>
+        <span>baseCamp papers and hypotheses. A paper page is not a measured run.</span>
       </a>
-      <a href="{{ get_url(path='@/architecture/NUCLEUS_ARCHITECTURE.md') }}" class="audience-card">
-        <span class="audience-icon" role="img" aria-label="Architecture">⚛️</span>
-        <strong>Understand the Architecture</strong>
-        <span>NUCLEUS composition — Tower, Nest, Node atomics on live hardware</span>
+      <a href="{{ get_url(path='@/data/_index.md') }}" class="audience-card">
+        <strong>Discover datasets</strong>
+        <span>Catalogs and braids. A name on a page is not proof the bytes are in the nest. An archive that is offline is still a known archive.</span>
+      </a>
+      <a href="{{ get_url(path='@/guidestone/live_spore_feed.md') }}" class="audience-card">
+        <strong>Verify evidence</strong>
+        <span>The live receipt keeps passed checks and failed checks in the same note.</span>
+      </a>
+      <a href="{{ get_url(path='@/science/CROSS_SPRING_EVIDENCE_MAP.md') }}" class="audience-card">
+        <strong>Compose experiments</strong>
+        <span>Where one spring's result is supposed to meet another. Composition is not yet a run.</span>
+      </a>
+      <a href="{{ config.base_url }}/llms-science.txt" class="audience-card">
+        <strong>Agent access</strong>
+        <span>A plain-text map of the science pages. It is an index, not a capability to execute.</span>
       </a>
     </div>
   </section>

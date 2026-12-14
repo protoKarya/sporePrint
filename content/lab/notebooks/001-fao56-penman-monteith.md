@@ -1,6 +1,6 @@
 +++
 title = "FAO-56 Penman-Monteith Reference Evapotranspiration (ET₀)"
-description = "FAO-56 Penman-Monteith reference evapotranspiration: validated to 1e-5 parity against published examples. Self-hosted precision agriculture in Rust."
+description = "FAO-56 Penman-Monteith reference evapotranspiration. The committed benchmark passed 64/64 against the paper's printed precision on 2026-12-14. Bangkok 5.7161, Uccle 3.8803, Lyon 4.5604 mm/day."
 date = 2026-07-18
 weight = 50
 
@@ -18,6 +18,8 @@ rendered_from = "001-fao56-penman-monteith.ipynb"
 **Abstract.** This notebook reproduces the FAO-56 Penman–Monteith reference evapotranspiration (ET₀) core algebra: saturation vapour pressure, the slope of the saturation curve, and the combined radiation–aerodynamic ET₀ equation. Worked examples (Bangkok, Uccle, Lyon) and tabulated vapour-pressure checks are validated against digitized FAO-56 benchmarks in the airSpring control suite.
 
 **For other springs:** Primal capability `science.et0_fao56`; Rust binary `validate_et0`. Results here should match `control/fao56/penman_monteith.py` when the same benchmark JSON is used.
+
+**Executed 2026-12-14.** `control/fao56/penman_monteith.py` against the committed `benchmark_fao56.json` reported 64/64 PASS. That count is the three Chapter 4 examples plus the printed rows of Tables 2.3 and 2.4. Computed ET₀ was Bangkok 5.7161 mm/day against the paper's 5.72, Uccle 3.8803 against 3.88, and Lyon 4.5604 against 4.56. The comparison is the paper's printed precision, not a 1e-5 claim.
 
 
 ## Theory

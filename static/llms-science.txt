@@ -2,9 +2,11 @@
 # Research surface for AI agents.
 # Scoped to: science, lab, thesis.
 
-> Self-hosted GPU-accelerated scientific computing in pure Rust. 175+
-> peer-reviewed papers reproduced. Every claim is executable evidence
-> on commodity hardware. No CUDA, no cloud.
+> Self-hosted scientific computing. A page in this index is a document.
+> It is executable only when a method, a dataset, and a recorded run are
+> attached. FAO-56 has a recorded local pass of 64/64 against the printed
+> hundredths in Allen et al. 1998. The lead-208 SEMF window 1600–1700 MeV
+> is a recorded miss at 1576.73 MeV. Do not treat the catalog counts as runs.
 
 ## Scope
 

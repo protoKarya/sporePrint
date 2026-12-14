@@ -64,6 +64,17 @@
 .nav-links a:hover { background: var(--c-accent-light); color: var(--c-accent); }
 .nav-links a.active { background: var(--c-accent-light); color: var(--c-accent); font-weight: 600; }
 .nav-divider { border-left: 1px solid var(--c-border); margin: 0.2rem 0.25rem; }
+.nav-faces { list-style: none; }
+.nav-faces summary {
+  cursor: pointer;
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  color: var(--c-nav-text);
+}
+.nav-faces summary:hover { background: var(--c-accent-light); color: var(--c-accent); }
+.nav-faces details[open] { display: flex; gap: 0.25rem; align-items: center; }
+.nav-faces details[open] a { font-size: 0.88rem; }
 .nav-toggle {
   display: none;
   background: none;

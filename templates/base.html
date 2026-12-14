@@ -175,9 +175,14 @@ Attribution: ecoPrimals (C) 2024-2026 — ORCID 0009-0004-2141-0321
         <li><a href="{{ get_url(path='@/contact.md') }}" {% if current_path is starting_with("/contact") %}class="active" aria-current="true"{% endif %}>Contact</a></li>
         <li><a href="https://github.com/ecoPrimals" rel="noopener">GitHub</a></li>
         <li class="nav-divider"></li>
-        <li><a href="https://sporeprint.primals.eco/from/science/to/me" title="ME face">ME</a></li>
-        <li><a href="https://sporeprint.primals.eco/from/science/to/earth" title="Earth face">Earth</a></li>
-        <li><a href="https://sporeprint.primals.eco/from/science/to/tube" title="Tube face">Tube</a></li>
+        <li class="nav-faces">
+          <details>
+            <summary>Other faces</summary>
+            <a href="https://sporeprint.primals.eco/from/science/to/me">ME</a>
+            <a href="https://sporeprint.primals.eco/from/science/to/earth">Earth</a>
+            <a href="https://sporeprint.primals.eco/from/science/to/tube">Tube</a>
+          </details>
+        </li>
       </ul>
       {% if config.build_search_index %}
       <div class="nav-search" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="search-results">
