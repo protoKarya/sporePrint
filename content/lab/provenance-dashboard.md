@@ -63,13 +63,13 @@ hash is that digest. `stored` was true and `deduplicated` was false.
 |-------|------------------------|
 | 1. Content hash | Local fingerprint. NestGate `content.put` returned the same digest. |
 | Retrieval | `content.get` returned the same 1,612 bytes. |
-| 2. DAG insertion | Missing. |
-| 3. Session commit | Missing. |
-| 4. Ledger write | Missing. |
-| 5. Attribution | The put carried source `wave-s53` and pipeline `fao56-execution-receipt`. No signature. |
-| 6. Witness | Missing. |
-| 7. Braid | Missing. |
-| Replication | Missing. |
+| 2. DAG insertion | rhizoCrypt session `01a276eb-74cb-7873-af11-bf72325c1654`. Vertex `c3c33e434c5310e8a691a37204f0ab172a9c33fcaaf39b3b5716fa2b9f80cb95` names the same BLAKE3. |
+| 3. Session commit | loamSpine answered liveness. `session.commit` was not called. |
+| 4. Ledger write | The sweetGrass braid reports `ledger_commit` null. |
+| 5. Attribution | sweetGrass braid `urn:braid:blake3:b4dac017796b970f5047b5b42635443a27bd4be691d1788013a806727cc1d227`. |
+| 6. Witness | `attribution.witness` at 2026-12-14T23:38:16Z, agent `wave-s6`, chain depth 1. This is not a BearDog signature. |
+| 7. Braid | The braid above. BearDog answered liveness. No signature call was made. |
+| Replication | `content.replicate` was not called. |
 
 The table in the section above remains the historical NUCLEUS snapshot.
 It is not evidence that this receipt completed seven stages. The live chain
